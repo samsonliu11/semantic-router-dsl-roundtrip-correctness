@@ -1,0 +1,140 @@
+{
+ "populations": {
+  "short decimals": 11,
+  "boundaries": 22,
+  "random": 20000
+ },
+ "weight": {
+  "save before #9250": {
+   "short decimals": {
+    "same": 11,
+    "rejected": 0,
+    "different": 0
+   },
+   "boundaries": {
+    "same": 9,
+    "rejected": 13,
+    "different": 0
+   },
+   "random": {
+    "same": 13022,
+    "rejected": 6978,
+    "different": 0
+   }
+  },
+  "save before C": {
+   "short decimals": {
+    "same": 11,
+    "rejected": 0,
+    "different": 0
+   },
+   "boundaries": {
+    "same": 22,
+    "rejected": 0,
+    "different": 0
+   },
+   "random": {
+    "same": 20000,
+    "rejected": 0,
+    "different": 0
+   }
+  },
+  "preview before D": {
+   "short decimals": {
+    "same": 11,
+    "rejected": 0,
+    "different": 0
+   },
+   "boundaries": {
+    "same": 9,
+    "rejected": 13,
+    "different": 0
+   },
+   "random": {
+    "same": 13022,
+    "rejected": 6978,
+    "different": 0
+   }
+  },
+  "save after B": {
+   "short decimals": {
+    "same": 11,
+    "rejected": 0,
+    "different": 0
+   },
+   "boundaries": {
+    "same": 22,
+    "rejected": 0,
+    "different": 0
+   },
+   "random": {
+    "same": 20000,
+    "rejected": 0,
+    "different": 0
+   }
+  },
+  "preview after B": {
+   "short decimals": {
+    "same": 11,
+    "rejected": 0,
+    "different": 0
+   },
+   "boundaries": {
+    "same": 22,
+    "rejected": 0,
+    "different": 0
+   },
+   "random": {
+    "same": 20000,
+    "rejected": 0,
+    "different": 0
+   }
+  }
+ },
+ "rung": {
+  "0": {
+   "read": null,
+   "written": null,
+   "readAgain": null
+  },
+  "1": {
+   "read": 1,
+   "written": "rung = 1",
+   "readAgain": 1
+  },
+  "7": {
+   "read": 7,
+   "written": "rung = 7",
+   "readAgain": 7
+  },
+  "2147483648": {
+   "read": 2147483648,
+   "written": "rung = 2147483648",
+   "readAgain": 2147483648
+  },
+  "-1": {
+   "read": -1,
+   "written": "rung = -1",
+   "readAgain": -1
+  },
+  "9007199254740991": {
+   "read": 9007199254740991,
+   "written": "rung = 9007199254740991",
+   "readAgain": 9007199254740991
+  },
+  "9007199254740993": {
+   "read": 9007199254740992,
+   "written": "rung = 9007199254740992",
+   "readAgain": 9007199254740992
+  },
+  "1000000000000000000000": {
+   "read": "rejected"
+  },
+  "1.0": {
+   "read": null,
+   "written": null,
+   "readAgain": null
+  }
+ },
+ "generatorDecimalExact": 20000
+}

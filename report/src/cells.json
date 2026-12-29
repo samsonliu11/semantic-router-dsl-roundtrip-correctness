@@ -1,0 +1,330 @@
+{
+ "before all four": [
+  "四个修复之前",
+  "四個修復之前"
+ ],
+ "after A": [
+  "A 之后",
+  "A 之後"
+ ],
+ "after #9250": [
+  "#9250 之后",
+  "#9250 之後"
+ ],
+ "after C": [
+  "C 之后",
+  "C 之後"
+ ],
+ "after D": [
+  "D 之后",
+  "D 之後"
+ ],
+ "after B": [
+  "B 之后",
+  "B 之後"
+ ],
+ "before A": [
+  "A 之前",
+  "A 之前"
+ ],
+ "before C": [
+  "C 之前",
+  "C 之前"
+ ],
+ "before D": [
+  "D 之前",
+  "D 之前"
+ ],
+ "all fixes": [
+  "全部修复",
+  "全部修復"
+ ],
+ "historical, seven attributes": [
+  "历史，七项设置",
+  "歷史，七項設定"
+ ],
+ "historical, compatibility": [
+  "历史，兼容性",
+  "歷史，相容性"
+ ],
+ "new, all nine attributes": [
+  "新网格，全部九项",
+  "新網格，全部九項"
+ ],
+ "model name": [
+  "模型名称",
+  "模型名稱"
+ ],
+ "values of the original check": [
+  "原检查的取值",
+  "原檢查的取值"
+ ],
+ "`mode`, before D": [
+  "`mode`，D 之前",
+  "`mode`，D 之前"
+ ],
+ "`mode`, after D": [
+  "`mode`，D 之后",
+  "`mode`，D 之後"
+ ],
+ "all six string attributes, after B": [
+  "全部六项字符串设置，B 之后",
+  "全部六項字串設定，B 之後"
+ ],
+ "random strings": [
+  "随机字符串",
+  "隨機字串"
+ ],
+ "Decompile and Compile": [
+  "反编译与编译",
+  "反編譯與編譯"
+ ],
+ "Builder edit and save": [
+  "Builder 编辑与保存",
+  "Builder 編輯與儲存"
+ ],
+ "all": [
+  "合计",
+  "合計"
+ ],
+ "indented top-level blocks": [
+  "顶层代码块有缩进",
+  "頂層程式碼區塊有縮排"
+ ],
+ "the edit is not applied": [
+  "编辑没有生效",
+  "編輯沒有生效"
+ ],
+ "description with outer spaces": [
+  "描述首尾有空格",
+  "描述首尾有空格"
+ ],
+ "something beside the references changes": [
+  "模型引用之外的内容改变",
+  "模型引用之外的內容改變"
+ ],
+ "name spelled with other escapes": [
+  "名称使用了其他转义写法",
+  "名稱使用了其他跳脫寫法"
+ ],
+ "comment after the recipe header": [
+  "配方的块头后有注释",
+  "配方的區塊標頭後有註解"
+ ],
+ "header text in a multi-line string": [
+  "多行字符串中含有块头文本",
+  "多行字串中含有區塊標頭文字"
+ ],
+ "the saved text cannot be parsed": [
+  "保存的文本无法解析",
+  "儲存的文字無法剖析"
+ ],
+ "CRLF inside a string of the recipe": [
+  "配方的字符串中含有 CRLF",
+  "配方的字串中含有 CRLF"
+ ],
+ "a reference and something else change": [
+  "模型引用和其他内容都改变",
+  "模型引用和其他內容都改變"
+ ],
+ "the edit is not applied, something else changes": [
+  "编辑没有生效，其他内容改变",
+  "編輯沒有生效，其他內容改變"
+ ],
+ "`main` without C and D, no B": [
+  "`main` 去掉 C 和 D，不含 B",
+  "`main` 去掉 C 和 D，不含 B"
+ ],
+ "`main`, no B": [
+  "`main`，不含 B",
+  "`main`，不含 B"
+ ],
+ "`main` with B": [
+  "`main` 加 B",
+  "`main` 加 B"
+ ],
+ "none": [
+  "无",
+  "無"
+ ],
+ "yes": [
+  "是",
+  "是"
+ ],
+ "**no**": [
+  "**否**",
+  "**否**"
+ ],
+ "serializer omits `reasoning_description`": [
+  "序列化函数遗漏 `reasoning_description`",
+  "序列化函式遺漏 `reasoning_description`"
+ ],
+ "serializer omits `rung`": [
+  "序列化函数遗漏 `rung`",
+  "序列化函式遺漏 `rung`"
+ ],
+ "form copy omits `reasoningDescription`": [
+  "到表单的复制遗漏 `reasoningDescription`",
+  "到表單的複製遺漏 `reasoningDescription`"
+ ],
+ "form copy omits `rung`": [
+  "到表单的复制遗漏 `rung`",
+  "到表單的複製遺漏 `rung`"
+ ],
+ "serializer omits `lora`": [
+  "序列化函数遗漏 `lora`",
+  "序列化函式遺漏 `lora`"
+ ],
+ "`false` treated as unset": [
+  "把 `false` 当作未设置",
+  "把 `false` 當作未設定"
+ ],
+ "`mode` not escaped": [
+  "`mode` 没有转义",
+  "`mode` 沒有跳脫"
+ ],
+ "`reasoning_description` not escaped": [
+  "`reasoning_description` 没有转义",
+  "`reasoning_description` 沒有跳脫"
+ ],
+ "`weight` not formatted": [
+  "`weight` 没有格式化",
+  "`weight` 沒有格式化"
+ ],
+ "wrong option name for `reasoning_description`": [
+  "`reasoning_description` 的选项名称写错",
+  "`reasoning_description` 的選項名稱寫錯"
+ ],
+ "scanner ignores comments": [
+  "扫描器不识别注释",
+  "掃描器不識別註解"
+ ],
+ "scanner ignores strings": [
+  "扫描器不识别字符串",
+  "掃描器不識別字串"
+ ],
+ "scanner ignores escapes in strings": [
+  "扫描器不识别字符串中的转义",
+  "掃描器不識別字串中的跳脫"
+ ],
+ "preview has its own serializer": [
+  "预览使用自己的序列化函数",
+  "預覽使用自己的序列化函式"
+ ],
+ "settings outside the form are dropped": [
+  "丢弃表单之外的设置",
+  "丟棄表單之外的設定"
+ ],
+ "zero `rung` treated as unset": [
+  "把值为零的 `rung` 当作未设置",
+  "把值為零的 `rung` 當作未設定"
+ ],
+ "scan starts at the header instead of its brace": [
+  "扫描从块头而不是从花括号开始",
+  "掃描從區塊標頭而不是從大括號開始"
+ ],
+ "parser ignores `reasoning_description`": [
+  "解析器忽略 `reasoning_description`",
+  "剖析器忽略 `reasoning_description`"
+ ],
+ "AST JSON omits `reasoningDescription`": [
+  "语法树的 JSON 遗漏 `reasoningDescription`",
+  "語法樹的 JSON 遺漏 `reasoningDescription`"
+ ],
+ "compiler drops it from `modelRefs`": [
+  "编译器从 `modelRefs` 中丢弃它",
+  "編譯器從 `modelRefs` 中丟棄它"
+ ],
+ "compiler drops it from iterations": [
+  "编译器从迭代中丢弃它",
+  "編譯器從迭代中丟棄它"
+ ],
+ "decompiler drops it from `modelRefs`": [
+  "反编译器从 `modelRefs` 中丢弃它",
+  "反編譯器從 `modelRefs` 中丟棄它"
+ ],
+ "decompiler drops it from iterations": [
+  "反编译器从迭代中丢弃它",
+  "反編譯器從迭代中丟棄它"
+ ],
+ "decompiler writes it unescaped": [
+  "反编译器写出时没有转义",
+  "反編譯器寫出時沒有跳脫"
+ ],
+ "`MODEL` omitted although descriptions differ": [
+  "描述不同时仍省略 `MODEL`",
+  "描述不同時仍省略 `MODEL`"
+ ],
+ "Dashboard unit tests, passed": [
+  "Dashboard 单元测试，通过数",
+  "Dashboard 單元測試，通過數"
+ ],
+ "type check": [
+  "类型检查",
+  "型別檢查"
+ ],
+ "ESLint": [
+  "ESLint",
+  "ESLint"
+ ],
+ "Prettier, files to reformat": [
+  "Prettier，需要重新格式化的文件",
+  "Prettier，需要重新格式化的檔案"
+ ],
+ "production build, first load and budget in KB": [
+  "生产构建，首次加载大小与预算（KB）",
+  "生產建構，首次載入大小與預算（KB）"
+ ],
+ "Go tests of `pkg/dsl` and `pkg/config`, passed": [
+  "`pkg/dsl` 和 `pkg/config` 的 Go 测试，通过数",
+  "`pkg/dsl` 和 `pkg/config` 的 Go 測試，通過數"
+ ],
+ "clean": [
+  "无问题",
+  "無問題"
+ ],
+ "same sources": [
+  "源代码相同",
+  "原始碼相同"
+ ],
+ "open form": [
+  "打开表单",
+  "開啟表單"
+ ],
+ "save": [
+  "保存",
+  "儲存"
+ ],
+ "preview": [
+  "预览",
+  "預覽"
+ ],
+ "find block": [
+  "查找代码块",
+  "尋找程式碼區塊"
+ ],
+ "parse": [
+  "解析",
+  "剖析"
+ ],
+ "compile": [
+  "编译",
+  "編譯"
+ ],
+ "decompile": [
+  "反编译",
+  "反編譯"
+ ],
+ "syntax tree as JSON": [
+  "语法树转为 JSON",
+  "語法樹轉為 JSON"
+ ],
+ "Dashboard": [
+  "Dashboard",
+  "Dashboard"
+ ],
+ "Go": [
+  "Go",
+  "Go"
+ ]
+}

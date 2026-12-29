@@ -1,0 +1,205 @@
+diff --git a/src/semantic-router/pkg/dsl/ast.go b/src/semantic-router/pkg/dsl/ast.go
+index 1d72fdf90..d6726f2c4 100644
+--- a/src/semantic-router/pkg/dsl/ast.go
++++ b/src/semantic-router/pkg/dsl/ast.go
+@@ -609,13 +609,14 @@ func (s *SignalRefExpr) GetPos() Position { return s.Pos }
+ 
+ // ModelRef represents a model reference in a ROUTE.
+ type ModelRef struct {
+-	Model     string
+-	Reasoning *bool
+-	Mode      string
+-	Effort    string
+-	LoRA      string
+-	ParamSize string
+-	Weight    float64
++	Model                string
++	Reasoning            *bool
++	Mode                 string
++	Effort               string
++	ReasoningDescription string
++	LoRA                 string
++	ParamSize            string
++	Weight               float64
+ 	// Rung is the model's place on the route's ladder (RETENTION move).
+ 	Rung int
+ 	Pos  Position
+diff --git a/src/semantic-router/pkg/dsl/ast_json.go b/src/semantic-router/pkg/dsl/ast_json.go
+index e94b35631..14917ccf9 100644
+--- a/src/semantic-router/pkg/dsl/ast_json.go
++++ b/src/semantic-router/pkg/dsl/ast_json.go
+@@ -170,15 +170,16 @@ type ModelDeclJSON struct {
+ 
+ // ModelRefJSON is the JSON form of ModelRef.
+ type ModelRefJSON struct {
+-	Model     string   `json:"model"`
+-	Reasoning *bool    `json:"reasoning,omitempty"`
+-	Mode      string   `json:"mode,omitempty"`
+-	Effort    string   `json:"effort,omitempty"`
+-	LoRA      string   `json:"lora,omitempty"`
+-	ParamSize string   `json:"paramSize,omitempty"`
+-	Weight    float64  `json:"weight,omitempty"`
+-	Rung      int      `json:"rung,omitempty"`
+-	Pos       Position `json:"pos"`
++	Model                string   `json:"model"`
++	Reasoning            *bool    `json:"reasoning,omitempty"`
++	Mode                 string   `json:"mode,omitempty"`
++	Effort               string   `json:"effort,omitempty"`
++	ReasoningDescription string   `json:"reasoningDescription,omitempty"`
++	LoRA                 string   `json:"lora,omitempty"`
++	ParamSize            string   `json:"paramSize,omitempty"`
++	Weight               float64  `json:"weight,omitempty"`
++	Rung                 int      `json:"rung,omitempty"`
++	Pos                  Position `json:"pos"`
+ }
+ 
+ // AlgoSpecJSON is the JSON form of AlgoSpec.
+@@ -432,15 +433,16 @@ func routeDeclToJSON(r *RouteDecl) *RouteDeclJSON {
+ 	}
+ 	for _, m := range r.Models {
+ 		rj.Models = append(rj.Models, &ModelRefJSON{
+-			Model:     m.Model,
+-			Reasoning: m.Reasoning,
+-			Mode:      m.Mode,
+-			Effort:    m.Effort,
+-			LoRA:      m.LoRA,
+-			ParamSize: m.ParamSize,
+-			Weight:    m.Weight,
+-			Rung:      m.Rung,
+-			Pos:       m.Pos,
++			Model:                m.Model,
++			Reasoning:            m.Reasoning,
++			Mode:                 m.Mode,
++			Effort:               m.Effort,
++			ReasoningDescription: m.ReasoningDescription,
++			LoRA:                 m.LoRA,
++			ParamSize:            m.ParamSize,
++			Weight:               m.Weight,
++			Rung:                 m.Rung,
++			Pos:                  m.Pos,
+ 		})
+ 	}
+ 	if r.Algorithm != nil {
+diff --git a/src/semantic-router/pkg/dsl/compiler_routes.go b/src/semantic-router/pkg/dsl/compiler_routes.go
+index eaba209b9..8fe6dc781 100644
+--- a/src/semantic-router/pkg/dsl/compiler_routes.go
++++ b/src/semantic-router/pkg/dsl/compiler_routes.go
+@@ -90,6 +90,9 @@ func (c *Compiler) appendModelRef(decision *config.Decision, m *ModelRef) {
+ 	if m.Mode != "" {
+ 		ref.ReasoningMode = m.Mode
+ 	}
++	if m.ReasoningDescription != "" {
++		ref.ReasoningDescription = m.ReasoningDescription
++	}
+ 	decision.ModelRefs = append(decision.ModelRefs, ref)
+ 
+ 	// Populate model_config for route-local model metadata fields.
+@@ -138,6 +141,9 @@ func (c *Compiler) compileCandidateIteration(iter *CandidateIterationDecl) confi
+ 		if model.Mode != "" {
+ 			ref.ReasoningMode = model.Mode
+ 		}
++		if model.ReasoningDescription != "" {
++			ref.ReasoningDescription = model.ReasoningDescription
++		}
+ 		compiled.Models = append(compiled.Models, ref)
+ 	}
+ 	for _, output := range iter.Outputs {
+diff --git a/src/semantic-router/pkg/dsl/decompiler_convert.go b/src/semantic-router/pkg/dsl/decompiler_convert.go
+index 4076200bc..bb59dc1ad 100644
+--- a/src/semantic-router/pkg/dsl/decompiler_convert.go
++++ b/src/semantic-router/pkg/dsl/decompiler_convert.go
+@@ -137,13 +137,14 @@ func (d *decompiler) decisionToRoute(dec *config.Decision) *RouteDecl {
+ 	// MODEL
+ 	for _, mr := range dec.ModelRefs {
+ 		ref := &ModelRef{
+-			Model:     mr.Model,
+-			Reasoning: mr.UseReasoning,
+-			Mode:      mr.ReasoningMode,
+-			Effort:    mr.ReasoningEffort,
+-			LoRA:      mr.LoRAName,
+-			Weight:    mr.Weight,
+-			Rung:      mr.Rung,
++			Model:                mr.Model,
++			Reasoning:            mr.UseReasoning,
++			Mode:                 mr.ReasoningMode,
++			Effort:               mr.ReasoningEffort,
++			ReasoningDescription: mr.ReasoningDescription,
++			LoRA:                 mr.LoRAName,
++			Weight:               mr.Weight,
++			Rung:                 mr.Rung,
+ 		}
+ 		ref.ParamSize = routeParamSize(d.cfg.ModelConfig, mr.Model)
+ 		route.Models = append(route.Models, ref)
+@@ -195,12 +196,13 @@ func candidateIterationConfigToDecl(iter config.CandidateIterationConfig) *Candi
+ 
+ func configModelRefToDSLModelRef(model config.ModelRef) *ModelRef {
+ 	return &ModelRef{
+-		Model:     model.Model,
+-		Reasoning: model.UseReasoning,
+-		Mode:      model.ReasoningMode,
+-		Effort:    model.ReasoningEffort,
+-		LoRA:      model.LoRAName,
+-		Weight:    model.Weight,
++		Model:                model.Model,
++		Reasoning:            model.UseReasoning,
++		Mode:                 model.ReasoningMode,
++		Effort:               model.ReasoningEffort,
++		ReasoningDescription: model.ReasoningDescription,
++		LoRA:                 model.LoRAName,
++		Weight:               model.Weight,
+ 	}
+ }
+ 
+@@ -299,6 +301,9 @@ func modelRefOptions(mr *config.ModelRef, modelConfig map[string]config.ModelPar
+ 	if mr.ReasoningMode != "" {
+ 		opts = append(opts, fmt.Sprintf("mode = %q", mr.ReasoningMode))
+ 	}
++	if mr.ReasoningDescription != "" {
++		opts = append(opts, fmt.Sprintf("reasoning_description = %q", mr.ReasoningDescription))
++	}
+ 	if mr.LoRAName != "" {
+ 		opts = append(opts, fmt.Sprintf("lora = %q", mr.LoRAName))
+ 	}
+diff --git a/src/semantic-router/pkg/dsl/decompiler_decisions.go b/src/semantic-router/pkg/dsl/decompiler_decisions.go
+index fb407b2ad..4f0cd5680 100644
+--- a/src/semantic-router/pkg/dsl/decompiler_decisions.go
++++ b/src/semantic-router/pkg/dsl/decompiler_decisions.go
+@@ -55,6 +55,9 @@ func candidateIterationModelRefOptions(model *config.ModelRef) string {
+ 	if model.ReasoningMode != "" {
+ 		opts = append(opts, fmt.Sprintf("mode = %q", model.ReasoningMode))
+ 	}
++	if model.ReasoningDescription != "" {
++		opts = append(opts, fmt.Sprintf("reasoning_description = %q", model.ReasoningDescription))
++	}
+ 	if model.LoRAName != "" {
+ 		opts = append(opts, fmt.Sprintf("lora = %q", model.LoRAName))
+ 	}
+@@ -78,9 +81,12 @@ func candidateIterationsCoverModelRefs(dec config.Decision) bool {
+ 	if len(dec.ModelRefs) != len(iter.Models) {
+ 		return false
+ 	}
++	// Omitting MODEL rebuilds the modelRefs from the iteration's models, so a
++	// modelRef whose reasoning_description differs keeps its MODEL line.
+ 	for i := range dec.ModelRefs {
+ 		if dec.ModelRefs[i].Model != iter.Models[i].Model ||
+-			dec.ModelRefs[i].LoRAName != iter.Models[i].LoRAName {
++			dec.ModelRefs[i].LoRAName != iter.Models[i].LoRAName ||
++			dec.ModelRefs[i].ReasoningDescription != iter.Models[i].ReasoningDescription {
+ 			return false
+ 		}
+ 	}
+diff --git a/src/semantic-router/pkg/dsl/parser.go b/src/semantic-router/pkg/dsl/parser.go
+index 012651b1f..041dde222 100644
+--- a/src/semantic-router/pkg/dsl/parser.go
++++ b/src/semantic-router/pkg/dsl/parser.go
+@@ -553,6 +553,10 @@ func rawToModelRef(r *rawModelRef) *ModelRef {
+ 			if v.Str != nil {
+ 				m.Mode = unquote(*v.Str)
+ 			}
++		case "reasoning_description":
++			if v.Str != nil {
++				m.ReasoningDescription = unquote(*v.Str)
++			}
+ 		case "lora":
+ 			if v.Str != nil {
+ 				m.LoRA = unquote(*v.Str)

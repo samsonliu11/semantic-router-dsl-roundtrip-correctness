@@ -1,0 +1,150 @@
+{
+ "historical": {
+  "values": 5451,
+  "before": {
+   "same": 2473,
+   "rejected": 2231,
+   "different": 747
+  },
+  "after": {
+   "same": 5451
+  },
+  "sixAttributes": {
+   "same": 5451
+  },
+  "preview": {
+   "same": 5413,
+   "blankModelLeftOut": 38
+  },
+  "failureKinds": {
+   "contains a backslash": {
+    "rejected": 484,
+    "different": 654
+   },
+   "contains a quote": {
+    "rejected": 1747,
+    "different": 93
+   }
+  }
+ },
+ "random": {
+  "values": 18199,
+  "before": {
+   "same": 7837,
+   "rejected": 5124,
+   "different": 5238
+  },
+  "after": {
+   "same": 18199
+  },
+  "sixAttributes": {
+   "same": 18199
+  },
+  "preview": {
+   "same": 18159,
+   "blankModelLeftOut": 40
+  },
+  "failureKinds": {
+   "contains a quote": {
+    "rejected": 4709,
+    "different": 1917
+   },
+   "contains a backslash": {
+    "different": 3321,
+    "rejected": 415
+   }
+  }
+ },
+ "literals": [
+  {
+   "literal": "\"enabled\"",
+   "value": "enabled",
+   "kept": true
+  },
+  {
+   "literal": "\"a\\\\b\"",
+   "value": "a\\b",
+   "kept": true
+  },
+  {
+   "literal": "\"a\\b\"",
+   "value": "a\b",
+   "kept": true
+  },
+  {
+   "literal": "\"C:\\\\new\"",
+   "value": "C:\\new",
+   "kept": true
+  },
+  {
+   "literal": "\"C:\\new\"",
+   "value": "C:\new",
+   "kept": true
+  },
+  {
+   "literal": "\"say \\\"hi\\\"\"",
+   "value": "say \"hi\"",
+   "kept": true
+  },
+  {
+   "literal": "\"a\\d\"",
+   "value": "a\\d",
+   "kept": true
+  },
+  {
+   "literal": "\"a\\d\\\"b\"",
+   "value": "a\\d\\\"b",
+   "kept": true
+  },
+  {
+   "literal": "\"\\x41\"",
+   "value": "A",
+   "kept": true
+  },
+  {
+   "literal": "\"\\101\"",
+   "value": "A",
+   "kept": true
+  },
+  {
+   "literal": "\"\\u4f18\"",
+   "value": "优",
+   "kept": true
+  },
+  {
+   "literal": "\"\\U0001f680\"",
+   "value": "🚀",
+   "kept": true
+  },
+  {
+   "literal": "\"\\xff\"",
+   "value": "�",
+   "kept": true
+  },
+  {
+   "literal": "\"two\nlines\"",
+   "value": "two\nlines",
+   "kept": true
+  },
+  {
+   "literal": "\"tab\there\"",
+   "value": "tab\there",
+   "kept": true
+  },
+  {
+   "literal": "\"优先 🚀\"",
+   "value": "优先 🚀",
+   "kept": true
+  },
+  {
+   "literal": "\"a\r\nb\"",
+   "value": "a\r\nb",
+   "kept": true
+  },
+  {
+   "literal": "\"\"",
+   "value": "",
+   "kept": true
+  }
+ ]
+}

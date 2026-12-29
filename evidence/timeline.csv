@@ -1,0 +1,31 @@
+utc,case,kind,actor,event,url
+2026-12-15T06:51:12Z,A,issue,Zi-Yi-Ming,Issue #8978 opened: the DSL round trip drops reasoning_description,https://github.com/vllm-project/semantic-router/issues/8978
+2026-12-15T07:05:30Z,A,pull request,DsThakurRawat,#8979 opened: a first fix without candidate iterations,https://github.com/vllm-project/semantic-router/pull/8979
+2026-12-15T13:01:50Z,A,pull request,DsThakurRawat,#8979 closed by its author in favour of the assigned fix,https://github.com/vllm-project/semantic-router/pull/8979#issuecomment-7735813660
+2026-12-15T13:51:25Z,A,pull request,samsonliu11,#9011 opened: fix for model references and candidate iterations,https://github.com/vllm-project/semantic-router/pull/9011
+2026-12-15T14:11:46Z,B,issue,samsonliu11,Issue #9013 opened: the Builder drops reasoning_description and rung,https://github.com/vllm-project/semantic-router/issues/9013
+2026-12-15T14:16:17Z,B,pull request,DsThakurRawat,#9015 opened: a fix for rung alone,https://github.com/vllm-project/semantic-router/pull/9015
+2026-12-15T14:39:59Z,B,pull request,DsThakurRawat,#9015 closed by its author in favour of a fix for both attributes,https://github.com/vllm-project/semantic-router/pull/9015#issuecomment-7738646922
+2026-12-15T22:35:10Z,A,review,Bevisy,#9011 approved,https://github.com/vllm-project/semantic-router/pull/9011
+2026-12-16T14:33:02Z,A,merge,merge queue,#9011 merged as ce89e0929,https://github.com/vllm-project/semantic-router/commit/ce89e09290aaefe869ad001066c01b16bbd85380
+2026-12-16T15:09:08Z,C,issue,samsonliu11,Issue #9174 opened: block scanners count braces in strings and comments,https://github.com/vllm-project/semantic-router/issues/9174
+2026-12-16T15:25:55Z,B,pull request,samsonliu11,#9178 opened: both attributes through the Builder,https://github.com/vllm-project/semantic-router/pull/9178
+2026-12-16T17:10:05Z,D,review,guan404ming,Review of #9178 points out that the preview has its own attribute list,https://github.com/vllm-project/semantic-router/pull/9178#discussion_r4949981427
+2026-12-17T12:28:41Z,C,pull request,samsonliu11,#9246 opened: a scanner that knows strings and comments,https://github.com/vllm-project/semantic-router/pull/9246
+2026-12-17T15:10:57Z,,merge,merge queue,#9250 by wilsonwu merged: weights as plain decimals,https://github.com/vllm-project/semantic-router/pull/9250
+2026-12-20T08:24:55Z,C,merge,merge queue,#9246 merged as 8177d6f3b,https://github.com/vllm-project/semantic-router/commit/8177d6f3bf8522231143ff399774351777eccc79
+2026-12-21T17:03:10Z,D,review,Zi-Yi-Ming,Asks to track the shared serializer in a follow-up,https://github.com/vllm-project/semantic-router/pull/9178#issuecomment-7920020303
+2026-12-23T05:35:16Z,B,integration,samsonliu11,#9178 merges main (#9246 and #9250) in 48f97186f,https://github.com/vllm-project/semantic-router/pull/9178#issuecomment-7980943302
+2026-12-25T16:42:35Z,D,issue,samsonliu11,Issue #10102 opened: the preview differs from the saved route,https://github.com/vllm-project/semantic-router/issues/10102
+2026-12-25T18:53:56Z,D,review,Bevisy,#10102 confirmed from the source and accepted,https://github.com/vllm-project/semantic-router/issues/10102#issuecomment-8073936590
+2026-12-27T07:46:42Z,D,pull request,samsonliu11,#10250 opened: one serializer for preview and save,https://github.com/vllm-project/semantic-router/pull/10250
+2026-12-27T19:34:47Z,D,merge,merge queue,#10250 merged as 30a3b21f6,https://github.com/vllm-project/semantic-router/commit/30a3b21f667834d3187e375e9170fc8918979241
+2026-12-28T01:09:46Z,B,integration,samsonliu11,#9178 merges main (#10250) in 9f4cf1b89 and uses the shared serializer,https://github.com/vllm-project/semantic-router/pull/9178#issuecomment-8135169738
+2026-12-28T08:19:41Z,B,review,Zi-Yi-Ming,#9178 approved again,https://github.com/vllm-project/semantic-router/pull/9178
+2026-12-28T08:27:25Z,B,review,wilsonwu,#9178 approved again,https://github.com/vllm-project/semantic-router/pull/9178
+2026-12-28T14:46:50Z,B,review,guan404ming,#9178 approved again,https://github.com/vllm-project/semantic-router/pull/9178
+2026-12-28T21:20:21Z,,issue,samsonliu11,Issue #10438 opened: a round trip replaces model settings by those of a candidate iteration,https://github.com/vllm-project/semantic-router/issues/10438
+2026-12-28T21:59:11Z,,issue,samsonliu11,Issue #10443 opened: the Builder reports Saved for an edit it did not write,https://github.com/vllm-project/semantic-router/issues/10443
+2026-12-28T22:00:07Z,,issue,samsonliu11,Issue #10444 opened: the Builder misses valid headers or edits a string,https://github.com/vllm-project/semantic-router/issues/10444
+2026-12-28T22:00:12Z,,issue,samsonliu11,Issue #10445 opened: the preview hides an empty model row,https://github.com/vllm-project/semantic-router/issues/10445
+2026-12-29T01:44:15Z,,merge,merge queue,#9856 by Bevisy merged: unknown and mistyped model options are reported,https://github.com/vllm-project/semantic-router/pull/9856

@@ -1,0 +1,43 @@
+{
+ "seed": 11003,
+ "documents": 20000,
+ "reference": {
+  "valid": 19000,
+  "rejectedValid": 0,
+  "misread": 0,
+  "invalid": 1000,
+  "acceptedInvalid": 0
+ },
+ "failures": [
+  {
+   "signature": "rejected",
+   "cause": "header text in a multi-line string",
+   "index": 17,
+   "count": 231
+  },
+  {
+   "signature": "dropped",
+   "cause": "indented top-level blocks",
+   "index": 36,
+   "count": 419
+  },
+  {
+   "signature": "other",
+   "cause": "description with outer spaces",
+   "index": 56,
+   "count": 382
+  },
+  {
+   "signature": "dropped",
+   "cause": "name spelled with other escapes",
+   "index": 60,
+   "count": 249
+  },
+  {
+   "signature": "dropped",
+   "cause": "comment after the recipe header",
+   "index": 127,
+   "count": 257
+  }
+ ]
+}

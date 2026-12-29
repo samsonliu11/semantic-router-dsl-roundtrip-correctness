@@ -1,0 +1,124 @@
+{
+ "failures": [
+  {
+   "signature": "rejected",
+   "cause": "header text in a multi-line string",
+   "index": 17,
+   "count": 1097,
+   "seed": 11001,
+   "route": {
+    "recipe": null,
+    "name": "first"
+   },
+   "stillFails": true,
+   "minimal": "SIGNAL keyword quoted {\n  keywords: [\"see\nROUTE first {\n}\"]\n  operator: \"O\"\n}\nROUTE first (description = \"a\\\\na\\rz\") {\n  PRIORITY 918\n}\n\n",
+   "saved": "SIGNAL keyword quoted {\n  keywords: [\"see\nROUTE first (description = \"a\\\\na\\rz\") {\n  PRIORITY 919\n\n}\n\"]\n  operator: \"O\"\n}\nROUTE first (description = \"a\\\\na\\rz\") {\n  PRIORITY 918\n}\n\n",
+   "routes": 1
+  },
+  {
+   "signature": "dropped",
+   "cause": "indented top-level blocks",
+   "index": 36,
+   "count": 2109,
+   "seed": 11001,
+   "route": {
+    "recipe": null,
+    "name": "first"
+   },
+   "stillFails": true,
+   "minimal": "  ROUTE first {\n    PRIORITY 495\n  }\n",
+   "saved": "  ROUTE first {\n    PRIORITY 495\n  }\n",
+   "routes": 1
+  },
+  {
+   "signature": "dropped",
+   "cause": "comment after the recipe header",
+   "index": 55,
+   "count": 1107,
+   "seed": 11001,
+   "route": {
+    "recipe": "office",
+    "name": "nested_one"
+   },
+   "stillFails": true,
+   "minimal": "PLUGIN p3 system_prompt {\n  system_prompt: \"=\"\n}\n\nRECIPE office { # } \"{\n  ROUTE nested_one {\n    PRIORITY 115\n  }\n\n}\n",
+   "saved": "PLUGIN p3 system_prompt {\n  system_prompt: \"=\"\n}\n\nRECIPE office {\n # } \"{\n  ROUTE nested_one {\n    PRIORITY 115\n  }\n}\n",
+   "routes": 1
+  },
+  {
+   "signature": "other",
+   "cause": "description with outer spaces",
+   "index": 56,
+   "count": 1880,
+   "seed": 11001,
+   "route": {
+    "recipe": null,
+    "name": "second-route"
+   },
+   "stillFails": true,
+   "minimal": "ROUTE second-route (description = \" fast \") {\n  PRIORITY 147\n}\n",
+   "saved": "ROUTE second-route (description = \"fast\") {\n  PRIORITY 148\n\n}\n",
+   "routes": 1
+  },
+  {
+   "signature": "dropped",
+   "cause": "name spelled with other escapes",
+   "index": 115,
+   "count": 1175,
+   "seed": 11001,
+   "route": {
+    "recipe": null,
+    "name": "needs \"quotes\" 名"
+   },
+   "stillFails": true,
+   "minimal": "ROUTE \"needs \\\"quotes\\\" \\u540d\" {\n  PRIORITY 852\n}\n\n",
+   "saved": "ROUTE \"needs \\\"quotes\\\" \\u540d\" {\n  PRIORITY 852\n}\n\n",
+   "routes": 1
+  },
+  {
+   "signature": "references+other",
+   "cause": "CRLF inside a string of the recipe",
+   "index": 1852,
+   "count": 8,
+   "seed": 11001,
+   "route": {
+    "recipe": "office",
+    "name": "nested_two"
+   },
+   "stillFails": true,
+   "minimal": "RECIPE office {\n  ROUTE nested_two {\n    PRIORITY 198\n  }\n  ROUTE nested_one {\n    PRIORITY 884\n    MODEL a (effort = \"\r\n\")\n  }\n\n}\n\n",
+   "saved": "RECIPE office {\n  ROUTE nested_two {\n    PRIORITY 199\n\n  }\n  ROUTE nested_one {\n    PRIORITY 884\n    MODEL a (effort = \"\n\")\n  }\n}\n\n",
+   "routes": 2
+  },
+  {
+   "signature": "other",
+   "cause": "CRLF inside a string of the recipe",
+   "index": 12627,
+   "count": 2,
+   "seed": 11002,
+   "route": {
+    "recipe": "office",
+    "name": "nested_three"
+   },
+   "stillFails": true,
+   "minimal": "RECIPE office {\n  ROUTE nested_three {\n    PRIORITY 4\n  }\n\n  ROUTE \"nested_one\" { # } \"{\n    PRIORITY 474\n    WHEN (NOT (keyword(\"math\")) AND (embedding(\"a\r\naz\") OR keyword(\"urgent\")) AND (keyword(\"a={\\\\na\\\\\\\"z\") OR keyword(\"math\")))\n  }\n}\n\n",
+   "saved": "RECIPE office {\n  ROUTE nested_three {\n    PRIORITY 5\n\n  }\n  ROUTE \"nested_one\" { # } \"{\n    PRIORITY 474\n    WHEN (NOT (keyword(\"math\")) AND (embedding(\"a\naz\") OR keyword(\"urgent\")) AND (keyword(\"a={\\\\na\\\\\\\"z\") OR keyword(\"math\")))\n  }\n}\n\n",
+   "routes": 2
+  },
+  {
+   "signature": "dropped+other",
+   "cause": "comment after the recipe header",
+   "index": 5193,
+   "count": 1,
+   "seed": 11005,
+   "route": {
+    "recipe": "office",
+    "name": "nested_three"
+   },
+   "stillFails": true,
+   "minimal": "RECIPE office { # } \"{\n  ROUTE nested_three {\n    PRIORITY 155\n    ALGORITHM static {  }\n    PLUGIN context\n    PLUGIN context { text: false\n      enabled: true }\n  }\n\n  ROUTE nested_two {\n    PRIORITY 959 # } \"{\n    PLUGIN tools { text: \"\r\n{}/*#﻿$&`SQL\"\n      enabled: false }\n  }\n\n}\n\n",
+   "saved": "RECIPE office {\n # } \"{\n  ROUTE nested_three {\n    PRIORITY 155\n    ALGORITHM static {  }\n    PLUGIN context\n    PLUGIN context { text: false\n      enabled: true }\n  }\n\n  ROUTE nested_two {\n    PRIORITY 959 # } \"{\n    PLUGIN tools { text: \"\n{}/*#﻿$&`SQL\"\n      enabled: false }\n  }\n}\n\n",
+   "routes": 2
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "semantic-router-dsl-roundtrip-correctness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bundler for the Dashboard sources under test. The experiments themselves use Node.js alone.",
+  "license": "MIT",
+  "devDependencies": { "esbuild": "0.28.1" }
+}

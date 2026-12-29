@@ -1,0 +1,9 @@
+{
+ "tree": "int",
+ "check": "build",
+ "exit": 1,
+ "seconds": 7,
+ "built": true,
+ "firstLoadGzipKB": 271.6,
+ "budgetKB": 255.0
+}

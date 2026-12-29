@@ -1,0 +1,588 @@
+{
+ "files": {
+  "yaml": 398,
+  "dsl": 14
+ },
+ "notLoaded": 203,
+ "loadErrors": {
+  "config file must use the canonical v_._ hierarchy; unexpected top-leve": 41,
+  "recipes[native-escalate]: decision _: stage _: model _ must name a pro": 1,
+  "recipes[default]: removed_field: domain conditions no longer declare t": 6,
+  "recipes[default].decisions[_]: signal jailbreak(_) is not declared in ": 1,
+  "metadata: removed_section: top-level metadata belongs to the layout be": 26,
+  "strategy: removed_section: top-level strategy belongs to the layout be": 1,
+  "global.router.auto_model_names: removed_field: the auto model names ar": 2,
+  "global.model_catalog.modules.prompt_guard: removed_section: global.mod": 4,
+  "recipes[default].decisions[support].candidateIterations[_].models[_]: ": 2,
+  "global.model_catalog.deployments.scorer: invalid_value: provider class": 1,
+  "global.model_catalog.deployments.content-safety-binary: invalid_value:": 1,
+  "global.model_catalog.deployments.sequence-classifier: invalid_value: p": 1,
+  "recipes[default].signals.domains[Math]: invalid_value: a domain rule n": 1,
+  "recipes[default].projections.scores[technical].inputs[general]: invali": 1,
+  "recipes[default].signals.domains[general]: invalid_value: a domain rul": 1,
+  "global.model_catalog.embeddings.default: invalid_value: embeddings.def": 1,
+  "recipes[default].signals.keywords[fuzzy_sensitive_keywords].method: in": 1,
+  "global.model_catalog.deployments.explainer: removed_field: the deploym": 2,
+  "version: invalid_value: config schema v_._ is removed; run _ (version:": 23,
+  "recipes[default].plugins[_]: invalid_value: an enabled RAG source on b": 1,
+  "global.model_catalog.deployments.remote-reranker: invalid_value: provi": 1,
+  "recipes[default].decisions[support].plugins[_]: invalid_value: system_": 1,
+  "recipes[default].signals.actions: removed_signal_type: the actions sig": 1,
+  "recipes[default].decisions[tradeoff].algorithm: removed_algorithm_type": 1,
+  "listeners[native].systemone: removed_field: a listener_vllm-sr config ": 1,
+  "recipes[default].decisions[verified].algorithm: removed_algorithm_type": 1,
+  "recipes[default].decisions[escalate].algorithm: removed_algorithm_type": 1,
+  "recipes[default].decisions[blended].algorithm: removed_algorithm_type:": 1,
+  "recipes[default].decisions[fast-first-token].algorithm: removed_algori": 1,
+  "recipes[default].decisions[knn-route].algorithm: removed_algorithm_typ": 1,
+  "recipes[default].decisions[pick].algorithm: removed_algorithm_type: al": 2,
+  "recipes[default].signals.domains[sciences].mmlu_categories: removed_fi": 1,
+  "recipes[default].signals.conversation[has_images].feature.source.type:": 1,
+  "recipes[default].decisions[orders].rules: removed_signal_type: conditi": 1,
+  "recipes[default].decisions[charts].rules: removed_signal_type: conditi": 1,
+  "recipes[default].signals.events: removed_signal_type: the events signa": 1,
+  "providers.models[claude].backend_refs[_]: removed_field: providers.mod": 1,
+  "recipes[default].model_bindings.jailbreak: removed_field: recipes[defa": 1,
+  "recipes[default].model_bindings.pii: removed_field: binding pii asks a": 1,
+  "recipes[default].decisions[agent].plugins[_]: removed_field: context_c": 2,
+  "recipes[default].data_policy: removed_field: a recipe_vllm-sr config m": 1,
+  "global.model_catalog.deployments.d_-remote.question_types: removed_fie": 1,
+  "global.model_catalog.deployments.hazard.operating_point: removed_field": 1,
+  "global.model_catalog.admission.embedding:mmbert: removed_field: admiss": 1,
+  "recipes[default].model_bindings.embedding: removed_field: the embeddin": 1,
+  "global.stores.response_cache.embedding_model: removed_field: embedding": 1,
+  "global.services.api.embeddings: removed_field: the embeddings API is r": 1,
+  "global.model_catalog.embeddings.multimodal: removed_field: embeddings.": 1,
+  "global.model_catalog.embeddings.semantic: removed_field: embeddings.se": 2,
+  "recipes[default].decisions[private-chat].emits: removed_field: emits i": 1,
+  "recipes[default].decisions[fused].algorithm: removed_field: algorithm.": 1,
+  "recipes[default].decisions[image]: removed_field: a decision_vllm-sr c": 2,
+  "recipes[default].decisions[text-and-image]: removed_field: a decision_": 1,
+  "global.integrations.looper.remom.model_names: removed_field: the model": 1,
+  "global.integrations.looper.fusion.model_names: removed_field: the mode": 1,
+  "recipes[default].decisions[support].plugins[_]: removed_field: masking": 1,
+  "recipes[default].decisions[assistant].plugins[_]: removed_field: memor": 1,
+  "providers.models[general].modality: removed_field: modality: ar is rem": 1,
+  "global.model_catalog.system.hallucination_explainer: removed_field: th": 1,
+  "global.runtime: removed_field: global.runtime belongs to the global la": 1,
+  "recipes[default].decisions[grounded].plugins[_]: removed_field: rag mi": 1,
+  "recipes[default].decisions[docs].plugins[_]: removed_field: rag top_k,": 1,
+  "global.model_catalog.bindings.rag.reranker: removed_field: the rag.rer": 1,
+  "recipes[support].routing: removed_field: recipes[].routing is removed;": 1,
+  "global.plugins[_]: removed_field: request_params strip_unknown is remo": 1,
+  "recipes[default].decisions[bounded].plugins[_]: removed_field: request": 1,
+  "recipes[default].decisions[faq].plugins[_]: removed_field: response_ca": 1,
+  "global.stores.semantic_cache: removed_field: global.stores.semantic_ca": 1,
+  "global.router.auto_model_name: removed_field: the auto model names are": 2,
+  "global.services.router_replay: removed_field: global.services.router_r": 1,
+  "recipes[default].model_bindings.safety.harmful: removed_field: a bindi": 1,
+  "global.model_catalog.deployments.fast.profile: removed_field: profile ": 1,
+  "recipes[default].decisions[pinned].algorithm: removed_field: algorithm": 1,
+  "recipes[default].decisions[private].plugins[_]: removed_field: tools p": 1,
+  "recipes[default].signals.kb: removed_signal_type: the kb signal is rem": 1,
+  "recipes[default].decisions[escalate].rules.conditions[asked_again]: re": 1,
+  "global.model_catalog.modules.safety: removed_section: global.model_cat": 1,
+  "recipes[grounded].decisions[grounded].plugins[_]: removed_plugin_type:": 1,
+  "recipes[default].decisions[images].plugins[_]: removed_plugin_type: pl": 1,
+  "recipes[default].decisions[docs].plugins[_]: removed_plugin_type: plug": 2,
+  "recipes[default].decisions[guarded].plugins[_]: removed_plugin_type: p": 1,
+  "recipes[default].decisions[faq].plugins[_]: removed_plugin_type: plugi": 1,
+  "recipes[default].decisions[chat].plugins[_]: removed_plugin_type: plug": 1,
+  "recipes[default].decisions[agent].plugins[_]: removed_plugin_type: plu": 1,
+  "recipes[default].signals.safety[unsafe-privacy].hazard: removed_field:": 1,
+  "global.model_catalog.external: removed_section: external models are re": 1,
+  "global.model_catalog.external[summarizer]: removed_section: external m": 1,
+  "global.integrations.tools: removed_section: global.integrations.tools ": 1,
+  "routing.modelCards: removed_section: routing.modelCards is removed; ru": 1,
+  "model_config: removed_section: top-level model_config belongs to the l": 4,
+  "global.model_catalog.modules.prompt_compression: removed_section: glob": 1,
+  "routing: removed_section: the top-level routing block is removed; run ": 1,
+  "recipes[default].signals.structure: removed_signal_type: the structure": 2,
+  "recipes[default].signals.systemone[difficulty]: question_type_unsuppor": 1,
+  "config contains unknown fields: unknown field _ in recipes[_].signals.": 1
+ },
+ "noReferences": 0,
+ "unique": 162,
+ "decisions": 485,
+ "references": 647,
+ "distribution": {
+  "reasoning": 642,
+  "effort": 135,
+  "reasoningDescription": 3,
+  "paramSize": 60,
+  "mode": 10,
+  "lora": 18,
+  "weight": 15,
+  "rung": 1
+ },
+ "backend": {
+  "without A": {
+   "tested": 162,
+   "rejected": 0,
+   "expected": 1531,
+   "kept": 1528,
+   "lost": 3,
+   "altered": 0,
+   "unreadable": 0,
+   "added": 2,
+   "byAttribute": {
+    "model": {
+     "expected": 647,
+     "kept": 647,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoning": {
+     "expected": 642,
+     "kept": 642,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "effort": {
+     "expected": 135,
+     "kept": 135,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "mode": {
+     "expected": 10,
+     "kept": 10,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoningDescription": {
+     "expected": 3,
+     "kept": 0,
+     "lost": 3,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "lora": {
+     "expected": 18,
+     "kept": 18,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "paramSize": {
+     "expected": 60,
+     "kept": 60,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "weight": {
+     "expected": 15,
+     "kept": 15,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "rung": {
+     "expected": 1,
+     "kept": 1,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    }
+   },
+   "intact": 159,
+   "stage": {},
+   "iterationsChanged": 1,
+   "failed": [
+    {
+     "file": "config/config.yaml",
+     "stage": "references",
+     "outcomes": [
+      [
+       "reasoningDescription",
+       "lost"
+      ],
+      [
+       "reasoningDescription",
+       "lost"
+      ],
+      [
+       "reasoningDescription",
+       "lost"
+      ]
+     ]
+    },
+    {
+     "file": "src/semantic-router/pkg/config/testdata/migrate/invalid-value-candidate-iteration-lora/after.yaml",
+     "stage": "references",
+     "outcomes": [
+      [
+       "model",
+       "added",
+       "general"
+      ]
+     ]
+    },
+    {
+     "file": "src/semantic-router/pkg/config/testdata/migrate/invalid-value-candidate-iteration-model/after.yaml",
+     "stage": "references",
+     "outcomes": [
+      [
+       "model",
+       "added",
+       "declared"
+      ]
+     ]
+    }
+   ]
+  },
+  "with A": {
+   "tested": 162,
+   "rejected": 0,
+   "expected": 1531,
+   "kept": 1531,
+   "lost": 0,
+   "altered": 0,
+   "unreadable": 0,
+   "added": 2,
+   "byAttribute": {
+    "model": {
+     "expected": 647,
+     "kept": 647,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoning": {
+     "expected": 642,
+     "kept": 642,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "effort": {
+     "expected": 135,
+     "kept": 135,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "mode": {
+     "expected": 10,
+     "kept": 10,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoningDescription": {
+     "expected": 3,
+     "kept": 3,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "lora": {
+     "expected": 18,
+     "kept": 18,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "paramSize": {
+     "expected": 60,
+     "kept": 60,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "weight": {
+     "expected": 15,
+     "kept": 15,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "rung": {
+     "expected": 1,
+     "kept": 1,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    }
+   },
+   "intact": 160,
+   "stage": {},
+   "iterationsChanged": 0,
+   "failed": [
+    {
+     "file": "src/semantic-router/pkg/config/testdata/migrate/invalid-value-candidate-iteration-lora/after.yaml",
+     "stage": "references",
+     "outcomes": [
+      [
+       "model",
+       "added",
+       "general"
+      ]
+     ]
+    },
+    {
+     "file": "src/semantic-router/pkg/config/testdata/migrate/invalid-value-candidate-iteration-model/after.yaml",
+     "stage": "references",
+     "outcomes": [
+      [
+       "model",
+       "added",
+       "declared"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "builder": {
+  "sources": 176,
+  "unreadable": [],
+  "edits": 722,
+  "subjects": {
+   "before all": {
+    "tested": 722,
+    "rejected": 0,
+    "expected": 69584,
+    "kept": 69028,
+    "lost": 556,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "byAttribute": {
+     "model": {
+      "expected": 23770,
+      "kept": 23770,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "reasoning": {
+      "expected": 23672,
+      "kept": 23672,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "effort": {
+      "expected": 9592,
+      "kept": 9592,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "mode": {
+      "expected": 242,
+      "kept": 242,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "reasoningDescription": {
+      "expected": 96,
+      "kept": 93,
+      "lost": 3,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "lora": {
+      "expected": 104,
+      "kept": 104,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "paramSize": {
+      "expected": 0,
+      "kept": 0,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "weight": {
+      "expected": 324,
+      "kept": 324,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "rung": {
+      "expected": 11784,
+      "kept": 11231,
+      "lost": 553,
+      "altered": 0,
+      "unreadable": 0
+     }
+    },
+    "failures": {
+     "references": 76
+    },
+    "documentsWithFailure": 10,
+    "previewDiffers": 415
+   },
+   "before B": {
+    "tested": 722,
+    "rejected": 0,
+    "expected": 69584,
+    "kept": 69028,
+    "lost": 556,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "byAttribute": {
+     "model": {
+      "expected": 23770,
+      "kept": 23770,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "reasoning": {
+      "expected": 23672,
+      "kept": 23672,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "effort": {
+      "expected": 9592,
+      "kept": 9592,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "mode": {
+      "expected": 242,
+      "kept": 242,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "reasoningDescription": {
+      "expected": 96,
+      "kept": 93,
+      "lost": 3,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "lora": {
+      "expected": 104,
+      "kept": 104,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "paramSize": {
+      "expected": 0,
+      "kept": 0,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "weight": {
+      "expected": 324,
+      "kept": 324,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "rung": {
+      "expected": 11784,
+      "kept": 11231,
+      "lost": 553,
+      "altered": 0,
+      "unreadable": 0
+     }
+    },
+    "failures": {
+     "references": 76
+    },
+    "documentsWithFailure": 10,
+    "previewDiffers": 0
+   },
+   "after B": {
+    "tested": 722,
+    "rejected": 0,
+    "expected": 69584,
+    "kept": 69584,
+    "lost": 0,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "byAttribute": {
+     "model": {
+      "expected": 23770,
+      "kept": 23770,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "reasoning": {
+      "expected": 23672,
+      "kept": 23672,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "effort": {
+      "expected": 9592,
+      "kept": 9592,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "mode": {
+      "expected": 242,
+      "kept": 242,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "reasoningDescription": {
+      "expected": 96,
+      "kept": 96,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "lora": {
+      "expected": 104,
+      "kept": 104,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "paramSize": {
+      "expected": 0,
+      "kept": 0,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "weight": {
+      "expected": 324,
+      "kept": 324,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     },
+     "rung": {
+      "expected": 11784,
+      "kept": 11784,
+      "lost": 0,
+      "altered": 0,
+      "unreadable": 0
+     }
+    },
+    "failures": {},
+    "documentsWithFailure": 0,
+    "previewDiffers": 0,
+    "failingFiles": []
+   }
+  }
+ }
+}

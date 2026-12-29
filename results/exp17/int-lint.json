@@ -1,0 +1,6 @@
+{
+ "tree": "int",
+ "check": "lint",
+ "exit": 0,
+ "seconds": 34
+}

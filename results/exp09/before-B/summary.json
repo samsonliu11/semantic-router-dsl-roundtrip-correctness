@@ -1,0 +1,102 @@
+{
+ "seed": 9001,
+ "cases": 200,
+ "iterations": [
+  1,
+  2,
+  5,
+  10,
+  25,
+  50,
+  100
+ ],
+ "backend": {},
+ "builder": {
+  "before B": {
+   "1": {
+    "tested": 200,
+    "rejected": 0,
+    "expected": 6141,
+    "kept": 5660,
+    "lost": 481,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "intact": 26,
+    "longerThanFirst": 0
+   },
+   "2": {
+    "tested": 200,
+    "rejected": 0,
+    "expected": 6141,
+    "kept": 5660,
+    "lost": 481,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "intact": 26,
+    "longerThanFirst": 0
+   },
+   "5": {
+    "tested": 200,
+    "rejected": 0,
+    "expected": 6141,
+    "kept": 5660,
+    "lost": 481,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "intact": 26,
+    "longerThanFirst": 0
+   },
+   "10": {
+    "tested": 200,
+    "rejected": 0,
+    "expected": 6141,
+    "kept": 5660,
+    "lost": 481,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "intact": 26,
+    "longerThanFirst": 0
+   },
+   "25": {
+    "tested": 200,
+    "rejected": 0,
+    "expected": 6141,
+    "kept": 5660,
+    "lost": 481,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "intact": 26,
+    "longerThanFirst": 0
+   },
+   "50": {
+    "tested": 200,
+    "rejected": 0,
+    "expected": 6141,
+    "kept": 5660,
+    "lost": 481,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "intact": 26,
+    "longerThanFirst": 0
+   },
+   "100": {
+    "tested": 200,
+    "rejected": 0,
+    "expected": 6141,
+    "kept": 5660,
+    "lost": 481,
+    "altered": 0,
+    "unreadable": 0,
+    "added": 0,
+    "intact": 26,
+    "longerThanFirst": 0
+   }
+  }
+ }
+}

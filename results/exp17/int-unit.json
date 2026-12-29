@@ -1,0 +1,26 @@
+{
+ "tree": "int",
+ "check": "unit",
+ "exit": 1,
+ "seconds": 220,
+ "passed": 2113,
+ "total": 2118,
+ "notPassed": [
+  "failed: src/app/routeLoaders.test.ts > route preloading can fetch the requested static route before authentication without requesting protected data",
+  "failed: src/components/recipePickerSupport.test.ts > the picker at fleet scale filters 640 recipes by name or public model fast enough for every keystroke",
+  "failed: src/pages/DashboardRouterIntelligence.test.tsx > DashboardRouterIntelligence lists the first recipes and links to the rest, so a fleet-sized config never grows Home",
+  "failed: src/pages/decisionRuntimeCatalogProjection.test.mjs > Decision catalog generation boundary checks drift in sources and output without importing the ML runtime or rewriting files",
+  "failed: src/playwrightInventory.test.js > keeps real deployment acceptance out of fixture CI and in dedicated inventories"
+ ],
+ "rerunAlone": {
+  "src/app/routeLoaders.test.ts > route preloading can fetch the requested static route before authentication without requesting protected data": "passed",
+  "src/components/recipePickerSupport.test.ts > the picker at fleet scale filters 640 recipes by name or public model fast enough for every keystroke": "passed",
+  "src/pages/DashboardRouterIntelligence.test.tsx > DashboardRouterIntelligence lists the first recipes and links to the rest, so a fleet-sized config never grows Home": "passed",
+  "src/pages/decisionRuntimeCatalogProjection.test.mjs > Decision catalog generation boundary checks drift in sources and output without importing the ML runtime or rewriting files": "passed",
+  "src/playwrightInventory.test.js > keeps real deployment acceptance out of fixture CI and in dedicated inventories": "passed"
+ },
+ "rerunFiles": {
+  "passed": 56,
+  "total": 56
+ }
+}

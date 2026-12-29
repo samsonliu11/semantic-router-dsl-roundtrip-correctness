@@ -1,0 +1,11 @@
+{
+ "tree": "main",
+ "check": "go",
+ "exit": 0,
+ "seconds": 428,
+ "passed": 3601,
+ "total": 3602,
+ "notPassed": [
+  "skipped: pkg/config > TestDashboardProfileHelmConfigLoadsAsCanonicalRuntime"
+ ]
+}

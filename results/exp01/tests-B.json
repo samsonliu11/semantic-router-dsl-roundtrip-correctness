@@ -1,0 +1,48 @@
+{
+ "fix": "B",
+ "revisions": {
+  "before": "30a3b21f6",
+  "after": "9f4cf1b89"
+ },
+ "files": [
+  "dashboard/frontend/src/pages/editor/editorRoute.test.ts"
+ ],
+ "before": {
+  "passed": 4,
+  "failed": [
+   "Builder route form keeps a MODEL reasoning_description and rung keeps a 'reasoning_description with reasoning …'",
+   "Builder route form keeps a MODEL reasoning_description and rung keeps a 'reasoning_description without a rung'",
+   "Builder route form keeps a MODEL reasoning_description and rung keeps a 'rung without a reasoning_description'",
+   "Builder route form keeps a MODEL reasoning_description and rung keeps both options when only the priority changes",
+   "Builder route form keeps a MODEL reasoning_description and rung saves an unchanged route with both options as written",
+   "Builder route form keeps a reasoning_description character for character keeps 'Chinese text'",
+   "Builder route form keeps a reasoning_description character for character keeps 'backslashes'",
+   "Builder route form keeps a reasoning_description character for character keeps 'leading and trailing spaces'",
+   "Builder route form keeps a reasoning_description character for character keeps 'newlines and tabs'",
+   "Builder route form keeps a reasoning_description character for character keeps 'only whitespace'",
+   "Builder route form keeps a reasoning_description character for character keeps 'quotation marks'",
+   "Builder route form keeps a reasoning_description character for character keeps 'several escapes together'",
+   "Builder route form keeps a reasoning_description character for character keeps 'supplementary-plane characters'",
+   "Builder route form keeps each model reference its own options keeps different options on each model, in order",
+   "Builder route form keeps each model reference its own options keeps one model at two reasoning settings on separate rungs",
+   "Builder route form keeps each model reference its own options keeps the existing models their options when a model is added or another option is edited",
+   "Builder route form keeps each model reference its own options keeps the remaining models their own options when one is removed",
+   "Builder route form keeps each model reference its own options writes the options only on the models that have them",
+   "Builder route form save path around the model options keeps the other options of a model reference",
+   "Builder route form save path around the model options leaves the other routes of the source as written",
+   "Builder route form save path around the model options previews the same reasoning_description and rung on each model as the save writes",
+   "Builder route form save path around the model options writes the same route again when a saved route is saved unchanged",
+   "Builder route form writes no options a model reference does not set writes a rung of -1 as a number",
+   "Builder route form writes no options a model reference does not set writes a rung of 0 as a number",
+   "Builder route form writes no options a model reference does not set writes a rung of 1 as a number",
+   "Builder route form writes no options a model reference does not set writes a rung of 7 as a number",
+   "Builder route form writes no options a model reference does not set writes a rung of 9007199254740991 as a number"
+  ],
+  "total": 31
+ },
+ "after": {
+  "passed": 31,
+  "failed": [],
+  "total": 31
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "fix": "A",
+ "revisions": {
+  "before": "73c381109",
+  "after": "ce89e0929"
+ },
+ "files": [
+  "src/semantic-router/pkg/dsl/model_ref_reasoning_description_test.go",
+  "src/semantic-router/pkg/dsl/reference_config_roundtrip_test.go"
+ ],
+ "before": {
+  "passed": 2,
+  "failed": [
+   "TestCandidateIterationReasoningDescriptionSurvivesDSLRoundTrip/iteration_covers_modelRefs",
+   "TestCandidateIterationReasoningDescriptionSurvivesDSLRoundTrip/modelRef_description_differs",
+   "TestModelRefReasoningDescriptionKeepsExactText",
+   "TestModelRefReasoningDescriptionSurvivesDSLRoundTrip",
+   "TestReferenceConfigSurvivesDSLRoundTrip"
+  ],
+  "total": 7
+ },
+ "after": {
+  "passed": 7,
+  "failed": [],
+  "total": 7
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "candidates": [
+  {
+   "id": "R1-reasoning",
+   "group": "backend",
+   "title": "modelRefs take reasoning from a candidate iteration of the same models",
+   "side": "before",
+   "observed": true,
+   "expected": false,
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":false}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":true}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-reasoning",
+   "group": "backend",
+   "title": "modelRefs take reasoning from a candidate iteration of the same models",
+   "side": "after",
+   "observed": true,
+   "expected": false,
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":false}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":true}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-weight",
+   "group": "backend",
+   "title": "modelRefs take weight from a candidate iteration of the same models",
+   "side": "before",
+   "observed": 2,
+   "expected": 0.5,
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":false,\"weight\":0.5}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":false,\"weight\":2}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-weight",
+   "group": "backend",
+   "title": "modelRefs take weight from a candidate iteration of the same models",
+   "side": "after",
+   "observed": 2,
+   "expected": 0.5,
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":false,\"weight\":0.5}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":false,\"weight\":2}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-effort",
+   "group": "backend",
+   "title": "modelRefs take effort from a candidate iteration of the same models",
+   "side": "before",
+   "observed": "high",
+   "expected": "low",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":true,\"reasoning_effort\":\"low\"}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":true,\"reasoning_effort\":\"high\"}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-effort",
+   "group": "backend",
+   "title": "modelRefs take effort from a candidate iteration of the same models",
+   "side": "after",
+   "observed": "high",
+   "expected": "low",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":true,\"reasoning_effort\":\"low\"}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":true,\"reasoning_effort\":\"high\"}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-reasoningDescription",
+   "group": "backend",
+   "title": "modelRefs take reasoningDescription from a candidate iteration of the same models",
+   "side": "before",
+   "observed": null,
+   "expected": "direct",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":false,\"reasoning_description\":\"direct\"}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":false,\"reasoning_description\":\"iterated\"}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-reasoningDescription",
+   "group": "backend",
+   "title": "modelRefs take reasoningDescription from a candidate iteration of the same models",
+   "side": "after",
+   "observed": "direct",
+   "expected": "direct",
+   "reproduces": false,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":false,\"reasoning_description\":\"direct\"}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":false,\"reasoning_description\":\"iterated\"}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-mode",
+   "group": "backend",
+   "title": "modelRefs take mode from a candidate iteration of the same models",
+   "side": "before",
+   "observed": null,
+   "expected": "enabled",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":true,\"reasoning_mode\":\"enabled\"}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":true}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R1-mode",
+   "group": "backend",
+   "title": "modelRefs take mode from a candidate iteration of the same models",
+   "side": "after",
+   "observed": null,
+   "expected": "enabled",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"family-a\"},\"models\":[{\"name\":\"family-a\",\"reasoning\":{\"type\":\"reasoning_effort\",\"parameter\":\"reasoning.effort\",\"activation_parameter\":\"enable_thinking\",\"levels\":[\"none\",\"low\",\"medium\",\"high\"],\"default\":\"medium\",\"disabled\":\"none\",\"modes\":[\"enabled\",\"disabled\"],\"default_mode\":\"enabled\"},\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"family-a\",\"use_reasoning\":true,\"reasoning_mode\":\"enabled\"}],\"candidateIterations\":[{\"variable\":\"candidate\",\"source\":\"models\",\"models\":[{\"model\":\"family-a\",\"use_reasoning\":true}],\"outputs\":[{\"type\":\"model\",\"value\":\"candidate\"}]}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R2-9223372036854776000",
+   "group": "backend",
+   "title": "a whole weight from 2^63 on is written without a decimal point and cannot be read back",
+   "side": "before",
+   "observed": "compile@1",
+   "expected": "kept",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"m\"},\"models\":[{\"name\":\"m\",\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"m\",\"use_reasoning\":false,\"weight\":9223372036854776000}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R2-9223372036854776000",
+   "group": "backend",
+   "title": "a whole weight from 2^63 on is written without a decimal point and cannot be read back",
+   "side": "after",
+   "observed": "compile@1",
+   "expected": "kept",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"m\"},\"models\":[{\"name\":\"m\",\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"m\",\"use_reasoning\":false,\"weight\":9223372036854776000}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R2-1e+21",
+   "group": "backend",
+   "title": "a whole weight from 2^63 on is written without a decimal point and cannot be read back",
+   "side": "before",
+   "observed": "compile@1",
+   "expected": "kept",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"m\"},\"models\":[{\"name\":\"m\",\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"m\",\"use_reasoning\":false,\"weight\":1e+21}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R2-1e+21",
+   "group": "backend",
+   "title": "a whole weight from 2^63 on is written without a decimal point and cannot be read back",
+   "side": "after",
+   "observed": "compile@1",
+   "expected": "kept",
+   "reproduces": true,
+   "input": "{\"version\":\"v0.5\",\"providers\":{\"defaults\":{\"model\":\"m\"},\"models\":[{\"name\":\"m\",\"loras\":[{\"name\":\"adapter\"},{\"name\":\"team/adapter v2\"}],\"backend_refs\":[{\"name\":\"backend-0\",\"endpoint\":\"127.0.0.1:8000\",\"protocol\":\"http\"}]}]},\"recipes\":[{\"name\":\"default\",\"decisions\":[{\"name\":\"d\",\"priority\":1,\"modelRefs\":[{\"model\":\"m\",\"use_reasoning\":false,\"weight\":1e+21}]}]}],\"entrypoints\":[{\"model_names\":[\"vllm-sr/auto\"],\"recipe\":\"default\",\"default\":true}]}"
+  },
+  {
+   "id": "R3",
+   "group": "parser",
+   "title": "an unknown model option is ignored without a diagnostic",
+   "side": "after",
+   "observed": {
+    "read": [
+     "model"
+    ],
+    "diagnosed": false
+   },
+   "expected": {
+    "read": [
+     "model"
+    ],
+    "diagnosed": true
+   },
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (reasoning_desc = \"typo\")\n}\n"
+  },
+  {
+   "id": "R4",
+   "group": "parser",
+   "title": "reasoning_family is ignored without a diagnostic",
+   "side": "after",
+   "observed": {
+    "read": [
+     "model"
+    ],
+    "diagnosed": false
+   },
+   "expected": {
+    "read": [
+     "model"
+    ],
+    "diagnosed": true
+   },
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (reasoning_family = \"qwen3\")\n}\n"
+  },
+  {
+   "id": "R5",
+   "group": "parser",
+   "title": "a rung with a decimal point is ignored without a diagnostic",
+   "side": "after",
+   "observed": {
+    "read": [
+     "model"
+    ],
+    "diagnosed": false
+   },
+   "expected": {
+    "read": [
+     "model"
+    ],
+    "diagnosed": true
+   },
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (rung = 2.0)\n}\n"
+  },
+  {
+   "id": "R4-save",
+   "group": "builder",
+   "title": "a save removes reasoning_family from the text",
+   "side": "before",
+   "observed": false,
+   "expected": true,
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (reasoning_family = \"qwen3\")\n}\n"
+  },
+  {
+   "id": "R3-save",
+   "group": "builder",
+   "title": "a save removes an unknown model option from the text",
+   "side": "before",
+   "observed": false,
+   "expected": true,
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (future_option = 3)\n}\n"
+  },
+  {
+   "id": "R6",
+   "group": "builder",
+   "title": "a line inside a multi-line string that looks like the route header is edited instead",
+   "side": "before",
+   "observed": {
+    "rejected": false,
+    "priority": 1
+   },
+   "expected": {
+    "rejected": false,
+    "priority": 9
+   },
+   "reproduces": true,
+   "input": "SIGNAL keyword notes {\n  keywords: [\"see\nROUTE r {\n}\"]\n}\n\nROUTE r {\n  PRIORITY 1\n}\n"
+  },
+  {
+   "id": "R7",
+   "group": "builder",
+   "title": "an edit of an indented top-level route is dropped",
+   "side": "before",
+   "observed": 1,
+   "expected": 9,
+   "reproduces": true,
+   "input": "  ROUTE r {\n    PRIORITY 1\n  }\n"
+  },
+  {
+   "id": "R8",
+   "group": "builder",
+   "title": "an edit in a recipe with a comment after its header is dropped",
+   "side": "before",
+   "observed": 1,
+   "expected": 9,
+   "reproduces": true,
+   "input": "RECIPE office { # staff\n  ROUTE r {\n    PRIORITY 1\n  }\n}\n"
+  },
+  {
+   "id": "R9",
+   "group": "builder",
+   "title": "an edit of a route whose name is written with other escapes is dropped",
+   "side": "before",
+   "observed": 1,
+   "expected": 9,
+   "reproduces": true,
+   "input": "ROUTE \"\\u540d\" {\n  PRIORITY 1\n}\n"
+  },
+  {
+   "id": "R10",
+   "group": "builder",
+   "title": "an edit in a recipe turns CRLF inside another route's string into LF",
+   "side": "before",
+   "observed": "two\nlines",
+   "expected": "two\r\nlines",
+   "reproduces": true,
+   "input": "RECIPE office {\n  ROUTE r {\n    PRIORITY 1\n  }\n  ROUTE other {\n    PRIORITY 2\n    MODEL \"m\" (reasoning_description = \"two\r\nlines\")\n  }\n}\n"
+  },
+  {
+   "id": "R11",
+   "group": "builder",
+   "title": "a save trims the route description",
+   "side": "before",
+   "observed": "outer",
+   "expected": " outer ",
+   "reproduces": true,
+   "input": "ROUTE r (description = \" outer \") {\n  PRIORITY 1\n}\n"
+  },
+  {
+   "id": "R12",
+   "group": "builder",
+   "title": "an empty model row is saved as MODEL \"\" and hidden in the preview",
+   "side": "before",
+   "observed": {
+    "saved": "  MODEL \"m\",\n        \"\"",
+    "shown": "  MODEL \"m\""
+   },
+   "expected": {
+    "saved": "  MODEL \"m\"",
+    "shown": "  MODEL \"m\""
+   },
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\"\n}\n"
+  },
+  {
+   "id": "R13",
+   "group": "builder",
+   "title": "a save drops comments inside the route",
+   "side": "before",
+   "observed": false,
+   "expected": true,
+   "reproduces": true,
+   "input": "ROUTE r {\n  # keep the ladder short\n  PRIORITY 1\n}\n"
+  },
+  {
+   "id": "R14",
+   "group": "builder",
+   "title": "a rung above 2^53 is rounded",
+   "side": "before",
+   "observed": null,
+   "expected": "9007199254740993",
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (rung = 9007199254740993)\n}\n"
+  },
+  {
+   "id": "R15",
+   "group": "builder",
+   "title": "a second MODEL statement is lost by the parser or the save",
+   "side": "before",
+   "observed": [
+    "a",
+    "b"
+   ],
+   "expected": [
+    "a",
+    "b"
+   ],
+   "reproduces": false,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"a\"\n  MODEL \"b\"\n}\n"
+  },
+  {
+   "id": "R16",
+   "group": "builder",
+   "title": "a string byte that is not UTF-8 becomes U+FFFD",
+   "side": "before",
+   "observed": null,
+   "expected": "\"\\xff\"",
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (reasoning_description = \"\\xff\")\n}\n"
+  },
+  {
+   "id": "R17",
+   "group": "builder",
+   "title": "explicit zeros and empty strings leave the text",
+   "side": "before",
+   "observed": "  MODEL \"m\"",
+   "expected": "  MODEL \"m\" (reasoning_description = \"\", weight = 0, rung = 0)",
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (weight = 0, rung = 0, reasoning_description = \"\")\n}\n"
+  },
+  {
+   "id": "R18",
+   "group": "preview",
+   "title": "the preview collapses white space inside a quoted signal name",
+   "side": "before",
+   "observed": "keyword(\"two spaces\")",
+   "expected": "keyword(\"two  spaces\")",
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  WHEN keyword(\"two  spaces\")\n}\n"
+  },
+  {
+   "id": "R19",
+   "group": "builder",
+   "title": "an edit of a route that a DECISION_TREE expands to is dropped",
+   "side": "before",
+   "observed": false,
+   "expected": true,
+   "reproduces": true,
+   "input": "DECISION_TREE t {\n  IF keyword(\"a\") {\n    NAME yes\n    MODEL \"m\"\n  }\n  ELSE {\n    NAME no\n    MODEL \"m\"\n  }\n}\n"
+  },
+  {
+   "id": "R4-save",
+   "group": "builder",
+   "title": "a save removes reasoning_family from the text",
+   "side": "after",
+   "observed": false,
+   "expected": true,
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (reasoning_family = \"qwen3\")\n}\n"
+  },
+  {
+   "id": "R3-save",
+   "group": "builder",
+   "title": "a save removes an unknown model option from the text",
+   "side": "after",
+   "observed": false,
+   "expected": true,
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (future_option = 3)\n}\n"
+  },
+  {
+   "id": "R6",
+   "group": "builder",
+   "title": "a line inside a multi-line string that looks like the route header is edited instead",
+   "side": "after",
+   "observed": {
+    "rejected": false,
+    "priority": 1
+   },
+   "expected": {
+    "rejected": false,
+    "priority": 9
+   },
+   "reproduces": true,
+   "input": "SIGNAL keyword notes {\n  keywords: [\"see\nROUTE r {\n}\"]\n}\n\nROUTE r {\n  PRIORITY 1\n}\n"
+  },
+  {
+   "id": "R7",
+   "group": "builder",
+   "title": "an edit of an indented top-level route is dropped",
+   "side": "after",
+   "observed": 1,
+   "expected": 9,
+   "reproduces": true,
+   "input": "  ROUTE r {\n    PRIORITY 1\n  }\n"
+  },
+  {
+   "id": "R8",
+   "group": "builder",
+   "title": "an edit in a recipe with a comment after its header is dropped",
+   "side": "after",
+   "observed": 1,
+   "expected": 9,
+   "reproduces": true,
+   "input": "RECIPE office { # staff\n  ROUTE r {\n    PRIORITY 1\n  }\n}\n"
+  },
+  {
+   "id": "R9",
+   "group": "builder",
+   "title": "an edit of a route whose name is written with other escapes is dropped",
+   "side": "after",
+   "observed": 1,
+   "expected": 9,
+   "reproduces": true,
+   "input": "ROUTE \"\\u540d\" {\n  PRIORITY 1\n}\n"
+  },
+  {
+   "id": "R10",
+   "group": "builder",
+   "title": "an edit in a recipe turns CRLF inside another route's string into LF",
+   "side": "after",
+   "observed": "two\nlines",
+   "expected": "two\r\nlines",
+   "reproduces": true,
+   "input": "RECIPE office {\n  ROUTE r {\n    PRIORITY 1\n  }\n  ROUTE other {\n    PRIORITY 2\n    MODEL \"m\" (reasoning_description = \"two\r\nlines\")\n  }\n}\n"
+  },
+  {
+   "id": "R11",
+   "group": "builder",
+   "title": "a save trims the route description",
+   "side": "after",
+   "observed": "outer",
+   "expected": " outer ",
+   "reproduces": true,
+   "input": "ROUTE r (description = \" outer \") {\n  PRIORITY 1\n}\n"
+  },
+  {
+   "id": "R12",
+   "group": "builder",
+   "title": "an empty model row is saved as MODEL \"\" and hidden in the preview",
+   "side": "after",
+   "observed": {
+    "saved": "  MODEL \"m\",\n        \"\"",
+    "shown": "  MODEL \"m\""
+   },
+   "expected": {
+    "saved": "  MODEL \"m\"",
+    "shown": "  MODEL \"m\""
+   },
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\"\n}\n"
+  },
+  {
+   "id": "R13",
+   "group": "builder",
+   "title": "a save drops comments inside the route",
+   "side": "after",
+   "observed": false,
+   "expected": true,
+   "reproduces": true,
+   "input": "ROUTE r {\n  # keep the ladder short\n  PRIORITY 1\n}\n"
+  },
+  {
+   "id": "R14",
+   "group": "builder",
+   "title": "a rung above 2^53 is rounded",
+   "side": "after",
+   "observed": "9007199254740992",
+   "expected": "9007199254740993",
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (rung = 9007199254740993)\n}\n"
+  },
+  {
+   "id": "R15",
+   "group": "builder",
+   "title": "a second MODEL statement is lost by the parser or the save",
+   "side": "after",
+   "observed": [
+    "a",
+    "b"
+   ],
+   "expected": [
+    "a",
+    "b"
+   ],
+   "reproduces": false,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"a\"\n  MODEL \"b\"\n}\n"
+  },
+  {
+   "id": "R16",
+   "group": "builder",
+   "title": "a string byte that is not UTF-8 becomes U+FFFD",
+   "side": "after",
+   "observed": "\"�\"",
+   "expected": "\"\\xff\"",
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (reasoning_description = \"\\xff\")\n}\n"
+  },
+  {
+   "id": "R17",
+   "group": "builder",
+   "title": "explicit zeros and empty strings leave the text",
+   "side": "after",
+   "observed": "  MODEL \"m\"",
+   "expected": "  MODEL \"m\" (reasoning_description = \"\", weight = 0, rung = 0)",
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  MODEL \"m\" (weight = 0, rung = 0, reasoning_description = \"\")\n}\n"
+  },
+  {
+   "id": "R18",
+   "group": "preview",
+   "title": "the preview collapses white space inside a quoted signal name",
+   "side": "after",
+   "observed": "keyword(\"two spaces\")",
+   "expected": "keyword(\"two  spaces\")",
+   "reproduces": true,
+   "input": "ROUTE r {\n  PRIORITY 1\n  WHEN keyword(\"two  spaces\")\n}\n"
+  },
+  {
+   "id": "R19",
+   "group": "builder",
+   "title": "an edit of a route that a DECISION_TREE expands to is dropped",
+   "side": "after",
+   "observed": false,
+   "expected": true,
+   "reproduces": true,
+   "input": "DECISION_TREE t {\n  IF keyword(\"a\") {\n    NAME yes\n    MODEL \"m\"\n  }\n  ELSE {\n    NAME no\n    MODEL \"m\"\n  }\n}\n"
+  }
+ ]
+}

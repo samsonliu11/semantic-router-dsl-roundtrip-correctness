@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use this report, its generators or its results, please cite it as below.
+type: software
+title: "Preserving Configuration Semantics Across DSL Round Trips and Visual Editors in vLLM Semantic Router"
+abstract: >-
+  An independent empirical case study of four related defects in vLLM Semantic Router, in which configuration values were
+  lost, altered or made unreadable between YAML, a routing DSL, a syntax tree, JSON and a visual form. The original Go and
+  TypeScript code of nine upstream revisions is run against an independent generator. Includes a formal model, eighteen
+  experiments, an ablation of the four fixes, a list of remaining defects, and an audit that recounts the published
+  numbers from raw rows. Not peer reviewed.
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/samsonliu11/semantic-router-dsl-roundtrip-correctness"
+authors:
+  - family-names: Liu
+    given-names: Samson
+    alias: samsonliu11
+keywords:
+  - configuration
+  - domain-specific language
+  - round trip
+  - serialization
+  - visual editor
+  - property-based testing
+  - LLM routing
+  - reproducible research

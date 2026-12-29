@@ -1,0 +1,28 @@
+{
+ "tree": "main",
+ "check": "unit",
+ "exit": 1,
+ "seconds": 219,
+ "passed": 2081,
+ "total": 2087,
+ "notPassed": [
+  "failed: src/app/routeLoaders.test.ts > route preloading can fetch the requested static route before authentication without requesting protected data",
+  "failed: src/pages/DashboardRouterIntelligence.test.tsx > DashboardRouterIntelligence lists the first recipes and links to the rest, so a fleet-sized config never grows Home",
+  "failed: src/pages/InsightsRunPanels.test.tsx > run panels pages the calls in the browser and keeps the agent and event filters",
+  "failed: src/pages/decisionRuntimeCatalogProjection.test.mjs > Decision catalog generation boundary checks drift in sources and output without importing the ML runtime or rewriting files",
+  "failed: src/playwrightInventory.test.js > keeps real deployment acceptance out of fixture CI and in dedicated inventories",
+  "failed: src/utils/modelCatalogApi.test.ts > built-in model catalog API evaluation records accepts a valid measured date as the available evaluation anchor"
+ ],
+ "rerunAlone": {
+  "src/app/routeLoaders.test.ts > route preloading can fetch the requested static route before authentication without requesting protected data": "passed",
+  "src/pages/DashboardRouterIntelligence.test.tsx > DashboardRouterIntelligence lists the first recipes and links to the rest, so a fleet-sized config never grows Home": "passed",
+  "src/pages/InsightsRunPanels.test.tsx > run panels pages the calls in the browser and keeps the agent and event filters": "passed",
+  "src/pages/decisionRuntimeCatalogProjection.test.mjs > Decision catalog generation boundary checks drift in sources and output without importing the ML runtime or rewriting files": "passed",
+  "src/playwrightInventory.test.js > keeps real deployment acceptance out of fixture CI and in dedicated inventories": "passed",
+  "src/utils/modelCatalogApi.test.ts > built-in model catalog API evaluation records accepts a valid measured date as the available evaluation anchor": "passed"
+ },
+ "rerunFiles": {
+  "passed": 56,
+  "total": 56
+ }
+}

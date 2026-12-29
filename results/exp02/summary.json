@@ -1,0 +1,1228 @@
+{
+ "cases": {
+  "modelRefs": 1344,
+  "candidateIterations": 448
+ },
+ "subjects": {
+  "73c381109": {
+   "stages": {
+    "modelRefs/decompiled text": {
+     "tested": 1344,
+     "rejected": 0,
+     "expected": 12064,
+     "kept": 9712,
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 480,
+       "kept": 480,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 384,
+       "kept": 384,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 2352,
+       "kept": 0,
+       "lost": 2352,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 672,
+       "kept": 672,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 1008,
+       "kept": 1008,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 1792,
+       "kept": 1792,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "modelRefs/merged configuration": {
+     "tested": 1344,
+     "rejected": 0,
+     "expected": 13408,
+     "kept": 11056,
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 480,
+       "kept": 480,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 384,
+       "kept": 384,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 2352,
+       "kept": 0,
+       "lost": 2352,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 672,
+       "kept": 672,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1344,
+       "kept": 1344,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 1008,
+       "kept": 1008,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 1792,
+       "kept": 1792,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "candidateIterations/merged configuration": {
+     "tested": 448,
+     "rejected": 0,
+     "expected": 3872,
+     "kept": 3088,
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 160,
+       "kept": 160,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 128,
+       "kept": 128,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 784,
+       "kept": 0,
+       "lost": 784,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 224,
+       "kept": 224,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 448,
+       "kept": 448,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 336,
+       "kept": 336,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "candidateIterations/merged iteration": {
+     "tested": 448,
+     "rejected": 0,
+     "expected": 3296,
+     "kept": 2512,
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 768,
+       "kept": 768,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 160,
+       "kept": 160,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 128,
+       "kept": 128,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 784,
+       "kept": 0,
+       "lost": 784,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 224,
+       "kept": 224,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 336,
+       "kept": 336,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    }
+   },
+   "failedStage": {}
+  },
+  "ce89e0929": {
+   "stages": {
+    "modelRefs/decompiled text": {
+     "tested": 1344,
+     "rejected": 0,
+     "expected": 12064,
+     "kept": 12064,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 480,
+       "kept": 480,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 384,
+       "kept": 384,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 2352,
+       "kept": 2352,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 672,
+       "kept": 672,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 1008,
+       "kept": 1008,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 1792,
+       "kept": 1792,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "modelRefs/merged configuration": {
+     "tested": 1344,
+     "rejected": 0,
+     "expected": 13408,
+     "kept": 13408,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 480,
+       "kept": 480,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 384,
+       "kept": 384,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 2352,
+       "kept": 2352,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 672,
+       "kept": 672,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1344,
+       "kept": 1344,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 1008,
+       "kept": 1008,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 1792,
+       "kept": 1792,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "candidateIterations/merged configuration": {
+     "tested": 448,
+     "rejected": 0,
+     "expected": 3872,
+     "kept": 3872,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 160,
+       "kept": 160,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 128,
+       "kept": 128,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 784,
+       "kept": 784,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 224,
+       "kept": 224,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 448,
+       "kept": 448,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 336,
+       "kept": 336,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "candidateIterations/merged iteration": {
+     "tested": 448,
+     "rejected": 0,
+     "expected": 3296,
+     "kept": 3296,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 768,
+       "kept": 768,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 160,
+       "kept": 160,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 128,
+       "kept": 128,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 784,
+       "kept": 784,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 224,
+       "kept": 224,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 336,
+       "kept": 336,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    }
+   },
+   "failedStage": {}
+  },
+  "main-noA": {
+   "stages": {
+    "modelRefs/decompiled text": {
+     "tested": 1344,
+     "rejected": 0,
+     "expected": 12064,
+     "kept": 9712,
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 480,
+       "kept": 480,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 384,
+       "kept": 384,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 2352,
+       "kept": 0,
+       "lost": 2352,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 672,
+       "kept": 672,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 1008,
+       "kept": 1008,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 1792,
+       "kept": 1792,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "modelRefs/merged configuration": {
+     "tested": 1344,
+     "rejected": 0,
+     "expected": 13408,
+     "kept": 11056,
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 480,
+       "kept": 480,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 384,
+       "kept": 384,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 2352,
+       "kept": 0,
+       "lost": 2352,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 672,
+       "kept": 672,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1344,
+       "kept": 1344,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 1008,
+       "kept": 1008,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 1792,
+       "kept": 1792,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "candidateIterations/merged configuration": {
+     "tested": 448,
+     "rejected": 0,
+     "expected": 3872,
+     "kept": 3088,
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 160,
+       "kept": 160,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 128,
+       "kept": 128,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 784,
+       "kept": 0,
+       "lost": 784,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 224,
+       "kept": 224,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 448,
+       "kept": 448,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 336,
+       "kept": 336,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "candidateIterations/merged iteration": {
+     "tested": 448,
+     "rejected": 0,
+     "expected": 3296,
+     "kept": 2512,
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 768,
+       "kept": 768,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 160,
+       "kept": 160,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 128,
+       "kept": 128,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 784,
+       "kept": 0,
+       "lost": 784,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 224,
+       "kept": 224,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 336,
+       "kept": 336,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    }
+   },
+   "failedStage": {}
+  },
+  "main": {
+   "stages": {
+    "modelRefs/decompiled text": {
+     "tested": 1344,
+     "rejected": 0,
+     "expected": 12064,
+     "kept": 12064,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 480,
+       "kept": 480,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 384,
+       "kept": 384,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 2352,
+       "kept": 2352,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 672,
+       "kept": 672,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 1008,
+       "kept": 1008,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 1792,
+       "kept": 1792,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "modelRefs/merged configuration": {
+     "tested": 1344,
+     "rejected": 0,
+     "expected": 13408,
+     "kept": 13408,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 2688,
+       "kept": 2688,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 480,
+       "kept": 480,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 384,
+       "kept": 384,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 2352,
+       "kept": 2352,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 672,
+       "kept": 672,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1344,
+       "kept": 1344,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 1008,
+       "kept": 1008,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 1792,
+       "kept": 1792,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "candidateIterations/merged configuration": {
+     "tested": 448,
+     "rejected": 0,
+     "expected": 3872,
+     "kept": 3872,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 160,
+       "kept": 160,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 128,
+       "kept": 128,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 784,
+       "kept": 784,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 224,
+       "kept": 224,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 448,
+       "kept": 448,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 336,
+       "kept": 336,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    },
+    "candidateIterations/merged iteration": {
+     "tested": 448,
+     "rejected": 0,
+     "expected": 3296,
+     "kept": 3296,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 896,
+       "kept": 896,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 768,
+       "kept": 768,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 160,
+       "kept": 160,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 128,
+       "kept": 128,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 784,
+       "kept": 784,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 224,
+       "kept": 224,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 336,
+       "kept": 336,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 0,
+       "kept": 0,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     }
+    }
+   },
+   "failedStage": {}
+  }
+ }
+}

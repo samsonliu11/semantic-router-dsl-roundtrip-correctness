@@ -1,0 +1,39 @@
+{
+ "name": "main-with-9178-specs",
+ "repeat": 2,
+ "tests": 10,
+ "runs": 20,
+ "passedRuns": 12,
+ "results": {
+  "builder-braces-in-strings.spec.ts > adds a Builder signal after a signal whose description holds a closing brace": {
+   "passed": 2
+  },
+  "builder-braces-in-strings.spec.ts > saves a Builder route whose system prompt holds a closing brace": {
+   "passed": 2
+  },
+  "builder-braces-in-strings.spec.ts > saves a Builder signal in a recipe whose strings hold braces": {
+   "passed": 2
+  },
+  "builder-braces-in-strings.spec.ts > saves a Builder signal whose description holds an opening brace": {
+   "passed": 2
+  },
+  "builder-route-model-options.spec.ts > keeps a model rung when another option of it is edited": {
+   "failed: Error: expect(received).toBe(expected) // Object.is equality": 2
+  },
+  "builder-route-model-options.spec.ts > keeps each model reasoning_description when only the priority of a Builder route changes": {
+   "failed: Error: expect(received).toContain(expected) // indexOf": 2
+  },
+  "builder-route-model-options.spec.ts > keeps each model rung when only the priority of a Builder route changes": {
+   "failed: Error: expect(received).toBe(expected) // Object.is equality": 2
+  },
+  "builder-route-model-options.spec.ts > keeps the other models their rungs when a Builder route drops one": {
+   "failed: Error: expect(received).toBe(expected) // Object.is equality": 2
+  },
+  "builder-route-preview.spec.ts > previews a small model weight as the decimal it is saved with": {
+   "passed": 2
+  },
+  "builder-route-preview.spec.ts > previews the model attributes a Builder route is saved with": {
+   "passed": 2
+  }
+ }
+}

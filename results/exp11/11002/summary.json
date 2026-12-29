@@ -1,0 +1,55 @@
+{
+ "seed": 11002,
+ "documents": 20000,
+ "reference": {
+  "valid": 19000,
+  "rejectedValid": 0,
+  "misread": 0,
+  "invalid": 1000,
+  "acceptedInvalid": 0
+ },
+ "failures": [
+  {
+   "signature": "dropped",
+   "cause": "name spelled with other escapes",
+   "index": 0,
+   "count": 236
+  },
+  {
+   "signature": "rejected",
+   "cause": "header text in a multi-line string",
+   "index": 16,
+   "count": 231
+  },
+  {
+   "signature": "dropped",
+   "cause": "indented top-level blocks",
+   "index": 36,
+   "count": 424
+  },
+  {
+   "signature": "other",
+   "cause": "description with outer spaces",
+   "index": 57,
+   "count": 365
+  },
+  {
+   "signature": "dropped",
+   "cause": "comment after the recipe header",
+   "index": 74,
+   "count": 249
+  },
+  {
+   "signature": "references+other",
+   "cause": "CRLF inside a string of the recipe",
+   "index": 7187,
+   "count": 2
+  },
+  {
+   "signature": "other",
+   "cause": "CRLF inside a string of the recipe",
+   "index": 12627,
+   "count": 1
+  }
+ ]
+}

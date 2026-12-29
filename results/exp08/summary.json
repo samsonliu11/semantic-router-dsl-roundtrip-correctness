@@ -1,0 +1,55 @@
+{
+ "seed": 8001,
+ "routes": 5000,
+ "subjects": {
+  "before D": {
+   "previewRejected": 1329,
+   "savedRejected": 187,
+   "comparable": 3532,
+   "sameRoute": 236,
+   "differs": {
+    "models": 3284,
+    "when": 222
+   },
+   "example": {
+    "fields": [
+     "models"
+    ],
+    "preview": "ROUTE first (description = \"繁體中文\") {\n  PRIORITY 505\n\n  WHEN NOT NOT domain(\"math\")\n\n  MODEL \"a优先z\",\n        \"model-a\" (effort = \"medium\", weight = 12.5)\n}",
+    "saved": "\nROUTE first (description = \"繁體中文\") {\n  PRIORITY 505\n\n  WHEN NOT NOT domain(\"math\")\n\n  MODEL \"a优先z\" (reasoning = false, lora = \"adapter\"),\n        \"model-a\" (mode = \"reason\", reasoning = false, effort = \"medium\", weight = 12.5)\n\n}\n"
+   }
+  },
+  "before B": {
+   "previewRejected": 0,
+   "savedRejected": 0,
+   "comparable": 5000,
+   "sameRoute": 4679,
+   "differs": {
+    "when": 321
+   },
+   "example": {
+    "fields": [
+     "when"
+    ],
+    "preview": "ROUTE second-route {\n  PRIORITY 745\n\n  WHEN (domain(\"code\") OR domain(\"code\") AND domain(\"urgent\") AND embedding(\"code\") OR keyword(\"a \\t//\\\"\\\\x41//a)\\\\x41}%dz\") OR keyword(\"urgent\") OR embedding(\"a🚀z\"))\n\n  MODEL \"llama_3.1\" (mode = \"enabled\", lora = \"adapter\", param_size = \"8b\"),\n        \"llama_3.1\" (mode = \"adaptive\", lora = \"adapter\", param_size = \"\\\\\\r\\\\x41`code review\", weight = 1),\n        \"gpt-oss-120b\" (mode = \"adaptive\", effort = \"low\"),\n        \"org/model-b\" (mode = \"long context\", effort = \"low\", lora = \"adapter\")\n}",
+    "saved": "\nROUTE second-route {\n  PRIORITY 745\n\n  WHEN (domain(\"code\") OR domain(\"code\") AND domain(\"urgent\") AND embedding(\"code\") OR keyword(\"a \\t//\\\"\\\\x41//a)\\\\x41}%dz\") OR keyword(\"urgent\") OR embedding(\"a🚀z\"))\n\n  MODEL \"llama_3.1\" (mode = \"enabled\", lora = \"adapter\", param_size = \"8b\"),\n        \"llama_3.1\" (mode = \"adaptive\", lora = \"adapter\", param_size = \"\\\\\\r\\\\x41`code review\", weight = 1),\n        \"gpt-oss-120b\" (mode = \"adaptive\", effort = \"low\"),\n        \"org/model-b\" (mode = \"long context\", effort = \"low\", lora = \"adapter\")\n\n}\n"
+   }
+  },
+  "after B": {
+   "previewRejected": 0,
+   "savedRejected": 0,
+   "comparable": 5000,
+   "sameRoute": 4679,
+   "differs": {
+    "when": 321
+   },
+   "example": {
+    "fields": [
+     "when"
+    ],
+    "preview": "ROUTE second-route {\n  PRIORITY 745\n\n  WHEN (domain(\"code\") OR domain(\"code\") AND domain(\"urgent\") AND embedding(\"code\") OR keyword(\"a \\t//\\\"\\\\x41//a)\\\\x41}%dz\") OR keyword(\"urgent\") OR embedding(\"a🚀z\"))\n\n  MODEL \"llama_3.1\" (mode = \"enabled\", lora = \"adapter\", param_size = \"8b\"),\n        \"llama_3.1\" (mode = \"adaptive\", reasoning_description = \"\\\\n 优先\\\\u0041\\r'été\", lora = \"adapter\", param_size = \"\\\\\\r\\\\x41`code review\", weight = 1),\n        \"gpt-oss-120b\" (mode = \"adaptive\", effort = \"low\"),\n        \"org/model-b\" (mode = \"long context\", effort = \"low\", lora = \"adapter\")\n}",
+    "saved": "\nROUTE second-route {\n  PRIORITY 745\n\n  WHEN (domain(\"code\") OR domain(\"code\") AND domain(\"urgent\") AND embedding(\"code\") OR keyword(\"a \\t//\\\"\\\\x41//a)\\\\x41}%dz\") OR keyword(\"urgent\") OR embedding(\"a🚀z\"))\n\n  MODEL \"llama_3.1\" (mode = \"enabled\", lora = \"adapter\", param_size = \"8b\"),\n        \"llama_3.1\" (mode = \"adaptive\", reasoning_description = \"\\\\n 优先\\\\u0041\\r'été\", lora = \"adapter\", param_size = \"\\\\\\r\\\\x41`code review\", weight = 1),\n        \"gpt-oss-120b\" (mode = \"adaptive\", effort = \"low\"),\n        \"org/model-b\" (mode = \"long context\", effort = \"low\", lora = \"adapter\")\n\n}\n"
+   }
+  }
+ }
+}

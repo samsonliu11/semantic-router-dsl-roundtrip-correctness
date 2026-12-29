@@ -1,0 +1,308 @@
+{
+ "documents": 1958,
+ "mutants": [
+  {
+   "mutant": "unmutated",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {},
+   "killedByProperties": {},
+   "firstFailingCase": null
+  },
+  {
+   "mutant": "serializer omits reasoning_description",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     21,
+     31
+    ]
+   },
+   "killedByProperties": {
+    "references": 1499
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "serializer omits rung",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     25,
+     31
+    ]
+   },
+   "killedByProperties": {
+    "references": 1497
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "form copy omits reasoningDescription",
+   "file": "src/pages/editor/editorRoute.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     21,
+     31
+    ]
+   },
+   "killedByProperties": {
+    "references": 1499
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "form copy omits rung",
+   "file": "src/pages/editor/editorRoute.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     20,
+     31
+    ]
+   },
+   "killedByProperties": {
+    "references": 1497
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "serializer omits lora",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     1,
+     31
+    ],
+    "pages/editor/editorRoutePreview.test.ts": [
+     5,
+     30
+    ]
+   },
+   "killedByProperties": {
+    "references": 1507
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "false treated as unset",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "lib/dslRouteBlock.test.ts": [
+     1,
+     5
+    ],
+    "pages/editor/editorRoute.test.ts": [
+     4,
+     31
+    ],
+    "pages/editor/editorRoutePreview.test.ts": [
+     4,
+     30
+    ]
+   },
+   "killedByProperties": {
+    "references": 975
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "mode not escaped",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoutePreview.test.ts": [
+     1,
+     30
+    ]
+   },
+   "killedByProperties": {
+    "references": 114,
+    "unstable": 114,
+    "rejected": 62
+   },
+   "firstFailingCase": 2
+  },
+  {
+   "mutant": "reasoning_description not escaped",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     7,
+     31
+    ]
+   },
+   "killedByProperties": {
+    "references": 284,
+    "unstable": 286,
+    "rejected": 229,
+    "other": 1
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "weight not formatted",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "lib/dslMutations.test.ts": [
+     1,
+     98
+    ],
+    "pages/editor/editorRoutePreview.test.ts": [
+     4,
+     30
+    ]
+   },
+   "killedByProperties": {
+    "rejected": 543
+   },
+   "firstFailingCase": 2
+  },
+  {
+   "mutant": "wrong option name for reasoning_description",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     21,
+     31
+    ]
+   },
+   "killedByProperties": {
+    "references": 1499,
+    "unstable": 1499
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "scanner ignores comments",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "lib/dslMutations.test.ts": [
+     33,
+     98
+    ],
+    "pages/builderPageRoutingScopeSupport.stringLiterals.test.ts": [
+     1,
+     3
+    ],
+    "pages/builderPageRoutingScopeSupport.test.ts": [
+     1,
+     10
+    ]
+   },
+   "killedByProperties": {
+    "rejected": 807,
+    "dropped": 93,
+    "other": 20,
+    "references": 8
+   },
+   "firstFailingCase": 2
+  },
+  {
+   "mutant": "scanner ignores strings",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "lib/dslMutations.test.ts": [
+     47,
+     98
+    ],
+    "pages/builderPageRoutingScopeSupport.test.ts": [
+     2,
+     10
+    ]
+   },
+   "killedByProperties": {
+    "dropped": 409,
+    "rejected": 463,
+    "references": 41,
+    "other": 58,
+    "unstable": 14
+   },
+   "firstFailingCase": 2
+  },
+  {
+   "mutant": "scanner ignores escapes in strings",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "lib/dslMutations.test.ts": [
+     2,
+     98
+    ]
+   },
+   "killedByProperties": {
+    "dropped": 518,
+    "rejected": 180,
+    "references": 34,
+    "other": 37,
+    "unstable": 20
+   },
+   "firstFailingCase": 1
+  },
+  {
+   "mutant": "preview has its own serializer",
+   "file": "src/pages/editor/editorRoute.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     1,
+     31
+    ],
+    "pages/editor/editorRoutePreview.test.ts": [
+     14,
+     30
+    ]
+   },
+   "killedByProperties": {
+    "preview": 1938
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "settings outside the form are dropped",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "lib/dslRouteBlock.test.ts": [
+     4,
+     5
+    ]
+   },
+   "killedByProperties": {
+    "other": 734
+   },
+   "firstFailingCase": 0
+  },
+  {
+   "mutant": "zero rung treated as unset",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {
+    "pages/editor/editorRoute.test.ts": [
+     1,
+     31
+    ]
+   },
+   "killedByProperties": {},
+   "firstFailingCase": null
+  },
+  {
+   "mutant": "scan starts at the header instead of its brace",
+   "file": "src/lib/dslMutations.ts",
+   "unitTests": 257,
+   "killedByUnitTests": {},
+   "killedByProperties": {},
+   "firstFailingCase": null
+  }
+ ]
+}

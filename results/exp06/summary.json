@@ -1,0 +1,68 @@
+{
+ "documents": 10000,
+ "goAgreesWithGenerator": 10000,
+ "blocks": 30021,
+ "blocksWithSpecialBraces": 18437,
+ "subjects": {
+  "before C": {
+   "correct": 12364,
+   "headerNotFound": 405,
+   "unclosed": 2909,
+   "tooShort": 13592,
+   "tooLong": 751,
+   "wrongStart": 0,
+   "plainBlocks": 11584,
+   "plainCorrect": 11472,
+   "documentsAllCorrect": 959
+  },
+  "after C": {
+   "correct": 29616,
+   "headerNotFound": 405,
+   "unclosed": 0,
+   "tooShort": 0,
+   "tooLong": 0,
+   "wrongStart": 0,
+   "plainBlocks": 11584,
+   "plainCorrect": 11472,
+   "documentsAllCorrect": 9595
+  },
+  "after B": {
+   "correct": 29616,
+   "headerNotFound": 405,
+   "unclosed": 0,
+   "tooShort": 0,
+   "tooLong": 0,
+   "wrongStart": 0,
+   "plainBlocks": 11584,
+   "plainCorrect": 11472,
+   "documentsAllCorrect": 9595
+  }
+ },
+ "malformed": {
+  "documents": 2000,
+  "rejectedByGo": 1993,
+  "subjects": {
+   "before C": {
+    "blocks": 5941,
+    "refused": 1049,
+    "spanGiven": 4892,
+    "spanStillRight": 2153,
+    "thrown": 0
+   },
+   "after C": {
+    "blocks": 5941,
+    "refused": 770,
+    "spanGiven": 5171,
+    "spanStillRight": 5171,
+    "thrown": 0
+   },
+   "after B": {
+    "blocks": 5941,
+    "refused": 770,
+    "spanGiven": 5171,
+    "spanStillRight": 5171,
+    "thrown": 0
+   }
+  }
+ }
+}

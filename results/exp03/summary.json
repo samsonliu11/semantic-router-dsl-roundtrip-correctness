@@ -1,0 +1,3312 @@
+{
+ "seed": 3001,
+ "documents": 300,
+ "subjects": {
+  "before all": {
+   "revision": "73c381109",
+   "edits": {
+    "save without a change": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 73,
+     "otherKept": 123
+    },
+    "priority": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    },
+    "description": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    },
+    "condition": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    },
+    "plugin added": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    },
+    "plugins removed": {
+     "tested": 300,
+     "rejected": 170,
+     "expected": 9727,
+     "kept": 3926,
+     "lost": 208,
+     "altered": 26,
+     "unreadable": 5567,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 811,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1100
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 400,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 546
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 420,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 537
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 406,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 573
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 338,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 579
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 411,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 566
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 414,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 583
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 399,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 530
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 327,
+       "lost": 80,
+       "altered": 1,
+       "unreadable": 553
+      }
+     },
+     "silent": 62,
+     "applied": 46,
+     "otherKept": 127
+    },
+    "algorithm": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    }
+   }
+  },
+  "after A": {
+   "revision": "ce89e0929",
+   "edits": {
+    "save without a change": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 73,
+     "otherKept": 123
+    },
+    "priority": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    },
+    "description": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    },
+    "condition": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    },
+    "plugin added": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    },
+    "plugins removed": {
+     "tested": 300,
+     "rejected": 170,
+     "expected": 9727,
+     "kept": 3926,
+     "lost": 208,
+     "altered": 26,
+     "unreadable": 5567,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 811,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1100
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 400,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 546
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 420,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 537
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 406,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 573
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 338,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 579
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 411,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 566
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 414,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 583
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 399,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 530
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 327,
+       "lost": 80,
+       "altered": 1,
+       "unreadable": 553
+      }
+     },
+     "silent": 62,
+     "applied": 46,
+     "otherKept": 127
+    },
+    "algorithm": {
+     "tested": 300,
+     "rejected": 174,
+     "expected": 9727,
+     "kept": 3796,
+     "lost": 201,
+     "altered": 26,
+     "unreadable": 5704,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 783,
+       "lost": 9,
+       "altered": 7,
+       "unreadable": 1128
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 381,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 565
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 410,
+       "lost": 6,
+       "altered": 1,
+       "unreadable": 547
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 391,
+       "lost": 7,
+       "altered": 6,
+       "unreadable": 588
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 330,
+       "lost": 73,
+       "altered": 1,
+       "unreadable": 590
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 399,
+       "lost": 6,
+       "altered": 0,
+       "unreadable": 578
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 399,
+       "lost": 10,
+       "altered": 4,
+       "unreadable": 598
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 384,
+       "lost": 6,
+       "altered": 3,
+       "unreadable": 545
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 319,
+       "lost": 76,
+       "altered": 1,
+       "unreadable": 565
+      }
+     },
+     "silent": 59,
+     "applied": 68,
+     "otherKept": 123
+    }
+   }
+  },
+  "before C": {
+   "revision": "c256272a8",
+   "edits": {
+    "save without a change": {
+     "tested": 300,
+     "rejected": 154,
+     "expected": 9727,
+     "kept": 4381,
+     "lost": 275,
+     "altered": 28,
+     "unreadable": 5043,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 910,
+       "lost": 12,
+       "altered": 7,
+       "unreadable": 998
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 447,
+       "lost": 10,
+       "altered": 3,
+       "unreadable": 497
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 477,
+       "lost": 7,
+       "altered": 1,
+       "unreadable": 479
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 454,
+       "lost": 8,
+       "altered": 8,
+       "unreadable": 522
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 370,
+       "lost": 103,
+       "altered": 1,
+       "unreadable": 520
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 460,
+       "lost": 7,
+       "altered": 0,
+       "unreadable": 516
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 465,
+       "lost": 12,
+       "altered": 4,
+       "unreadable": 530
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 450,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 477
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 348,
+       "lost": 108,
+       "altered": 1,
+       "unreadable": 504
+      }
+     },
+     "silent": 78,
+     "applied": 93,
+     "otherKept": 142
+    },
+    "priority": {
+     "tested": 300,
+     "rejected": 154,
+     "expected": 9727,
+     "kept": 4381,
+     "lost": 275,
+     "altered": 28,
+     "unreadable": 5043,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 910,
+       "lost": 12,
+       "altered": 7,
+       "unreadable": 998
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 447,
+       "lost": 10,
+       "altered": 3,
+       "unreadable": 497
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 477,
+       "lost": 7,
+       "altered": 1,
+       "unreadable": 479
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 454,
+       "lost": 8,
+       "altered": 8,
+       "unreadable": 522
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 370,
+       "lost": 103,
+       "altered": 1,
+       "unreadable": 520
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 460,
+       "lost": 7,
+       "altered": 0,
+       "unreadable": 516
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 465,
+       "lost": 12,
+       "altered": 4,
+       "unreadable": 530
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 450,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 477
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 348,
+       "lost": 108,
+       "altered": 1,
+       "unreadable": 504
+      }
+     },
+     "silent": 78,
+     "applied": 88,
+     "otherKept": 142
+    },
+    "description": {
+     "tested": 300,
+     "rejected": 154,
+     "expected": 9727,
+     "kept": 4381,
+     "lost": 275,
+     "altered": 28,
+     "unreadable": 5043,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 910,
+       "lost": 12,
+       "altered": 7,
+       "unreadable": 998
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 447,
+       "lost": 10,
+       "altered": 3,
+       "unreadable": 497
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 477,
+       "lost": 7,
+       "altered": 1,
+       "unreadable": 479
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 454,
+       "lost": 8,
+       "altered": 8,
+       "unreadable": 522
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 370,
+       "lost": 103,
+       "altered": 1,
+       "unreadable": 520
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 460,
+       "lost": 7,
+       "altered": 0,
+       "unreadable": 516
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 465,
+       "lost": 12,
+       "altered": 4,
+       "unreadable": 530
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 450,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 477
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 348,
+       "lost": 108,
+       "altered": 1,
+       "unreadable": 504
+      }
+     },
+     "silent": 78,
+     "applied": 88,
+     "otherKept": 142
+    },
+    "condition": {
+     "tested": 300,
+     "rejected": 154,
+     "expected": 9727,
+     "kept": 4381,
+     "lost": 275,
+     "altered": 28,
+     "unreadable": 5043,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 910,
+       "lost": 12,
+       "altered": 7,
+       "unreadable": 998
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 447,
+       "lost": 10,
+       "altered": 3,
+       "unreadable": 497
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 477,
+       "lost": 7,
+       "altered": 1,
+       "unreadable": 479
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 454,
+       "lost": 8,
+       "altered": 8,
+       "unreadable": 522
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 370,
+       "lost": 103,
+       "altered": 1,
+       "unreadable": 520
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 460,
+       "lost": 7,
+       "altered": 0,
+       "unreadable": 516
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 465,
+       "lost": 12,
+       "altered": 4,
+       "unreadable": 530
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 450,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 477
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 348,
+       "lost": 108,
+       "altered": 1,
+       "unreadable": 504
+      }
+     },
+     "silent": 78,
+     "applied": 88,
+     "otherKept": 142
+    },
+    "plugin added": {
+     "tested": 300,
+     "rejected": 154,
+     "expected": 9727,
+     "kept": 4381,
+     "lost": 275,
+     "altered": 28,
+     "unreadable": 5043,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 910,
+       "lost": 12,
+       "altered": 7,
+       "unreadable": 998
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 447,
+       "lost": 10,
+       "altered": 3,
+       "unreadable": 497
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 477,
+       "lost": 7,
+       "altered": 1,
+       "unreadable": 479
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 454,
+       "lost": 8,
+       "altered": 8,
+       "unreadable": 522
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 370,
+       "lost": 103,
+       "altered": 1,
+       "unreadable": 520
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 460,
+       "lost": 7,
+       "altered": 0,
+       "unreadable": 516
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 465,
+       "lost": 12,
+       "altered": 4,
+       "unreadable": 530
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 450,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 477
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 348,
+       "lost": 108,
+       "altered": 1,
+       "unreadable": 504
+      }
+     },
+     "silent": 78,
+     "applied": 88,
+     "otherKept": 142
+    },
+    "plugins removed": {
+     "tested": 300,
+     "rejected": 154,
+     "expected": 9727,
+     "kept": 4381,
+     "lost": 275,
+     "altered": 28,
+     "unreadable": 5043,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 910,
+       "lost": 12,
+       "altered": 7,
+       "unreadable": 998
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 447,
+       "lost": 10,
+       "altered": 3,
+       "unreadable": 497
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 477,
+       "lost": 7,
+       "altered": 1,
+       "unreadable": 479
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 454,
+       "lost": 8,
+       "altered": 8,
+       "unreadable": 522
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 370,
+       "lost": 103,
+       "altered": 1,
+       "unreadable": 520
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 460,
+       "lost": 7,
+       "altered": 0,
+       "unreadable": 516
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 465,
+       "lost": 12,
+       "altered": 4,
+       "unreadable": 530
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 450,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 477
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 348,
+       "lost": 108,
+       "altered": 1,
+       "unreadable": 504
+      }
+     },
+     "silent": 78,
+     "applied": 58,
+     "otherKept": 142
+    },
+    "algorithm": {
+     "tested": 300,
+     "rejected": 154,
+     "expected": 9727,
+     "kept": 4381,
+     "lost": 275,
+     "altered": 28,
+     "unreadable": 5043,
+     "added": 16,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 910,
+       "lost": 12,
+       "altered": 7,
+       "unreadable": 998
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 447,
+       "lost": 10,
+       "altered": 3,
+       "unreadable": 497
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 477,
+       "lost": 7,
+       "altered": 1,
+       "unreadable": 479
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 454,
+       "lost": 8,
+       "altered": 8,
+       "unreadable": 522
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 370,
+       "lost": 103,
+       "altered": 1,
+       "unreadable": 520
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 460,
+       "lost": 7,
+       "altered": 0,
+       "unreadable": 516
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 465,
+       "lost": 12,
+       "altered": 4,
+       "unreadable": 530
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 450,
+       "lost": 8,
+       "altered": 3,
+       "unreadable": 477
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 348,
+       "lost": 108,
+       "altered": 1,
+       "unreadable": 504
+      }
+     },
+     "silent": 78,
+     "applied": 88,
+     "otherKept": 142
+    }
+   }
+  },
+  "before D": {
+   "revision": "e2c862c35",
+   "edits": {
+    "save without a change": {
+     "tested": 300,
+     "rejected": 6,
+     "expected": 9727,
+     "kept": 8819,
+     "lost": 732,
+     "altered": 15,
+     "unreadable": 161,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1892,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 35
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 943,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 14
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 949,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 960,
+       "lost": 0,
+       "altered": 15,
+       "unreadable": 17
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 621,
+       "lost": 356,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 19
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 996,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 921,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 573,
+       "lost": 376,
+       "altered": 0,
+       "unreadable": 12
+      }
+     },
+     "silent": 260,
+     "applied": 289,
+     "otherKept": 294
+    },
+    "priority": {
+     "tested": 300,
+     "rejected": 6,
+     "expected": 9727,
+     "kept": 8819,
+     "lost": 732,
+     "altered": 15,
+     "unreadable": 161,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1892,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 35
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 943,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 14
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 949,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 960,
+       "lost": 0,
+       "altered": 15,
+       "unreadable": 17
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 621,
+       "lost": 356,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 19
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 996,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 921,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 573,
+       "lost": 376,
+       "altered": 0,
+       "unreadable": 12
+      }
+     },
+     "silent": 260,
+     "applied": 283,
+     "otherKept": 294
+    },
+    "description": {
+     "tested": 300,
+     "rejected": 6,
+     "expected": 9727,
+     "kept": 8819,
+     "lost": 732,
+     "altered": 15,
+     "unreadable": 161,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1892,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 35
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 943,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 14
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 949,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 960,
+       "lost": 0,
+       "altered": 15,
+       "unreadable": 17
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 621,
+       "lost": 356,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 19
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 996,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 921,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 573,
+       "lost": 376,
+       "altered": 0,
+       "unreadable": 12
+      }
+     },
+     "silent": 260,
+     "applied": 283,
+     "otherKept": 294
+    },
+    "condition": {
+     "tested": 300,
+     "rejected": 6,
+     "expected": 9727,
+     "kept": 8819,
+     "lost": 732,
+     "altered": 15,
+     "unreadable": 161,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1892,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 35
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 943,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 14
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 949,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 960,
+       "lost": 0,
+       "altered": 15,
+       "unreadable": 17
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 621,
+       "lost": 356,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 19
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 996,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 921,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 573,
+       "lost": 376,
+       "altered": 0,
+       "unreadable": 12
+      }
+     },
+     "silent": 260,
+     "applied": 283,
+     "otherKept": 294
+    },
+    "plugin added": {
+     "tested": 300,
+     "rejected": 6,
+     "expected": 9727,
+     "kept": 8819,
+     "lost": 732,
+     "altered": 15,
+     "unreadable": 161,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1892,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 35
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 943,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 14
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 949,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 960,
+       "lost": 0,
+       "altered": 15,
+       "unreadable": 17
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 621,
+       "lost": 356,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 19
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 996,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 921,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 573,
+       "lost": 376,
+       "altered": 0,
+       "unreadable": 12
+      }
+     },
+     "silent": 260,
+     "applied": 283,
+     "otherKept": 294
+    },
+    "plugins removed": {
+     "tested": 300,
+     "rejected": 6,
+     "expected": 9727,
+     "kept": 8819,
+     "lost": 732,
+     "altered": 15,
+     "unreadable": 161,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1892,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 35
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 943,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 14
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 949,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 960,
+       "lost": 0,
+       "altered": 15,
+       "unreadable": 17
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 621,
+       "lost": 356,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 19
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 996,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 921,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 573,
+       "lost": 376,
+       "altered": 0,
+       "unreadable": 12
+      }
+     },
+     "silent": 260,
+     "applied": 189,
+     "otherKept": 294
+    },
+    "algorithm": {
+     "tested": 300,
+     "rejected": 6,
+     "expected": 9727,
+     "kept": 8819,
+     "lost": 732,
+     "altered": 15,
+     "unreadable": 161,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1892,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 35
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 943,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 14
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 949,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 960,
+       "lost": 0,
+       "altered": 15,
+       "unreadable": 17
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 621,
+       "lost": 356,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 19
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 996,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 15
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 921,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 17
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 573,
+       "lost": 376,
+       "altered": 0,
+       "unreadable": 12
+      }
+     },
+     "silent": 260,
+     "applied": 283,
+     "otherKept": 294
+    }
+   }
+  },
+  "before B": {
+   "revision": "30a3b21f6",
+   "edits": {
+    "save without a change": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 8979,
+     "lost": 748,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 627,
+       "lost": 367,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 580,
+       "lost": 381,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 266,
+     "applied": 295,
+     "otherKept": 300
+    },
+    "priority": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 8979,
+     "lost": 748,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 627,
+       "lost": 367,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 580,
+       "lost": 381,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 266,
+     "applied": 289,
+     "otherKept": 300
+    },
+    "description": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 8979,
+     "lost": 748,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 627,
+       "lost": 367,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 580,
+       "lost": 381,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 266,
+     "applied": 289,
+     "otherKept": 300
+    },
+    "condition": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 8979,
+     "lost": 748,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 627,
+       "lost": 367,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 580,
+       "lost": 381,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 266,
+     "applied": 289,
+     "otherKept": 300
+    },
+    "plugin added": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 8979,
+     "lost": 748,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 627,
+       "lost": 367,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 580,
+       "lost": 381,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 266,
+     "applied": 289,
+     "otherKept": 300
+    },
+    "plugins removed": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 8979,
+     "lost": 748,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 627,
+       "lost": 367,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 580,
+       "lost": 381,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 266,
+     "applied": 192,
+     "otherKept": 300
+    },
+    "algorithm": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 8979,
+     "lost": 748,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 627,
+       "lost": 367,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 580,
+       "lost": 381,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 266,
+     "applied": 289,
+     "otherKept": 300
+    }
+   }
+  },
+  "after B": {
+   "revision": "9f4cf1b89",
+   "edits": {
+    "save without a change": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 9727,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 994,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 961,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 0,
+     "applied": 295,
+     "otherKept": 300
+    },
+    "priority": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 9727,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 994,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 961,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 0,
+     "applied": 289,
+     "otherKept": 300
+    },
+    "description": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 9727,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 994,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 961,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 0,
+     "applied": 289,
+     "otherKept": 300
+    },
+    "condition": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 9727,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 994,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 961,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 0,
+     "applied": 289,
+     "otherKept": 300
+    },
+    "plugin added": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 9727,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 994,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 961,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 0,
+     "applied": 289,
+     "otherKept": 300
+    },
+    "plugins removed": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 9727,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 994,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 961,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 0,
+     "applied": 192,
+     "otherKept": 300
+    },
+    "algorithm": {
+     "tested": 300,
+     "rejected": 0,
+     "expected": 9727,
+     "kept": 9727,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0,
+     "byAttribute": {
+      "model": {
+       "expected": 1927,
+       "kept": 1927,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoning": {
+       "expected": 957,
+       "kept": 957,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "effort": {
+       "expected": 964,
+       "kept": 964,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "mode": {
+       "expected": 992,
+       "kept": 992,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "reasoningDescription": {
+       "expected": 994,
+       "kept": 994,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "lora": {
+       "expected": 983,
+       "kept": 983,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "paramSize": {
+       "expected": 1011,
+       "kept": 1011,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "weight": {
+       "expected": 938,
+       "kept": 938,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      },
+      "rung": {
+       "expected": 961,
+       "kept": 961,
+       "lost": 0,
+       "altered": 0,
+       "unreadable": 0
+      }
+     },
+     "silent": 0,
+     "applied": 289,
+     "otherKept": 300
+    }
+   }
+  }
+ }
+}

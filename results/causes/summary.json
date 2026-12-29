@@ -1,0 +1,15 @@
+{
+ "headers": {
+  "blocks": 30021,
+  "notFound": 405,
+  "escapeInName": 405,
+  "other": 0
+ },
+ "conditions": {
+  "routes": 5000,
+  "differ": 321,
+  "whiteSpaceInName": 321,
+  "other": 0,
+  "whiteSpaceButEqual": 0
+ }
+}

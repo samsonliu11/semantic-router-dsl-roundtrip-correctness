@@ -1,0 +1,638 @@
+{
+ "seed": 14001,
+ "configurations": 2000,
+ "combinations": {
+  "none": {
+   "tested": 2000,
+   "rejected": 94,
+   "expected": 52770,
+   "kept": 43976,
+   "lost": 6487,
+   "altered": 0,
+   "unreadable": 2307,
+   "added": 0,
+   "byAttribute": {
+    "model": {
+     "expected": 10923,
+     "kept": 10434,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 489
+    },
+    "reasoning": {
+     "expected": 10923,
+     "kept": 10434,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 489
+    },
+    "effort": {
+     "expected": 4202,
+     "kept": 4014,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 188
+    },
+    "mode": {
+     "expected": 2516,
+     "kept": 2392,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 124
+    },
+    "reasoningDescription": {
+     "expected": 5556,
+     "kept": 0,
+     "lost": 5318,
+     "altered": 0,
+     "unreadable": 238
+    },
+    "lora": {
+     "expected": 3225,
+     "kept": 3089,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 136
+    },
+    "paramSize": {
+     "expected": 6942,
+     "kept": 6628,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 314
+    },
+    "weight": {
+     "expected": 5493,
+     "kept": 5246,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 247
+    },
+    "rung": {
+     "expected": 2990,
+     "kept": 1739,
+     "lost": 1169,
+     "altered": 0,
+     "unreadable": 82
+    }
+   },
+   "intact": 111,
+   "silent": 1795,
+   "dropped": 80,
+   "previewDiffers": 1907
+  },
+  "B": {
+   "tested": 2000,
+   "rejected": 94,
+   "expected": 52770,
+   "kept": 45145,
+   "lost": 5318,
+   "altered": 0,
+   "unreadable": 2307,
+   "added": 0,
+   "byAttribute": {
+    "model": {
+     "expected": 10923,
+     "kept": 10434,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 489
+    },
+    "reasoning": {
+     "expected": 10923,
+     "kept": 10434,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 489
+    },
+    "effort": {
+     "expected": 4202,
+     "kept": 4014,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 188
+    },
+    "mode": {
+     "expected": 2516,
+     "kept": 2392,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 124
+    },
+    "reasoningDescription": {
+     "expected": 5556,
+     "kept": 0,
+     "lost": 5318,
+     "altered": 0,
+     "unreadable": 238
+    },
+    "lora": {
+     "expected": 3225,
+     "kept": 3089,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 136
+    },
+    "paramSize": {
+     "expected": 6942,
+     "kept": 6628,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 314
+    },
+    "weight": {
+     "expected": 5493,
+     "kept": 5246,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 247
+    },
+    "rung": {
+     "expected": 2990,
+     "kept": 2908,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 82
+    }
+   },
+   "intact": 150,
+   "silent": 1756,
+   "dropped": 80,
+   "previewDiffers": 1907
+  },
+  "C": {
+   "tested": 2000,
+   "rejected": 0,
+   "expected": 52770,
+   "kept": 46045,
+   "lost": 6725,
+   "altered": 0,
+   "unreadable": 0,
+   "added": 0,
+   "byAttribute": {
+    "model": {
+     "expected": 10923,
+     "kept": 10923,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoning": {
+     "expected": 10923,
+     "kept": 10923,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "effort": {
+     "expected": 4202,
+     "kept": 4202,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "mode": {
+     "expected": 2516,
+     "kept": 2516,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoningDescription": {
+     "expected": 5556,
+     "kept": 0,
+     "lost": 5556,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "lora": {
+     "expected": 3225,
+     "kept": 3225,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "paramSize": {
+     "expected": 6942,
+     "kept": 6942,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "weight": {
+     "expected": 5493,
+     "kept": 5493,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "rung": {
+     "expected": 2990,
+     "kept": 1821,
+     "lost": 1169,
+     "altered": 0,
+     "unreadable": 0
+    }
+   },
+   "intact": 128,
+   "silent": 1872,
+   "dropped": 0,
+   "previewDiffers": 1907
+  },
+  "D": {
+   "tested": 2000,
+   "rejected": 94,
+   "expected": 52770,
+   "kept": 43976,
+   "lost": 6487,
+   "altered": 0,
+   "unreadable": 2307,
+   "added": 0,
+   "byAttribute": {
+    "model": {
+     "expected": 10923,
+     "kept": 10434,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 489
+    },
+    "reasoning": {
+     "expected": 10923,
+     "kept": 10434,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 489
+    },
+    "effort": {
+     "expected": 4202,
+     "kept": 4014,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 188
+    },
+    "mode": {
+     "expected": 2516,
+     "kept": 2392,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 124
+    },
+    "reasoningDescription": {
+     "expected": 5556,
+     "kept": 0,
+     "lost": 5318,
+     "altered": 0,
+     "unreadable": 238
+    },
+    "lora": {
+     "expected": 3225,
+     "kept": 3089,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 136
+    },
+    "paramSize": {
+     "expected": 6942,
+     "kept": 6628,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 314
+    },
+    "weight": {
+     "expected": 5493,
+     "kept": 5246,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 247
+    },
+    "rung": {
+     "expected": 2990,
+     "kept": 1739,
+     "lost": 1169,
+     "altered": 0,
+     "unreadable": 82
+    }
+   },
+   "intact": 111,
+   "silent": 1795,
+   "dropped": 80,
+   "previewDiffers": 0
+  },
+  "BC": {
+   "tested": 2000,
+   "rejected": 0,
+   "expected": 52770,
+   "kept": 47214,
+   "lost": 5556,
+   "altered": 0,
+   "unreadable": 0,
+   "added": 0,
+   "byAttribute": {
+    "model": {
+     "expected": 10923,
+     "kept": 10923,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoning": {
+     "expected": 10923,
+     "kept": 10923,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "effort": {
+     "expected": 4202,
+     "kept": 4202,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "mode": {
+     "expected": 2516,
+     "kept": 2516,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoningDescription": {
+     "expected": 5556,
+     "kept": 0,
+     "lost": 5556,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "lora": {
+     "expected": 3225,
+     "kept": 3225,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "paramSize": {
+     "expected": 6942,
+     "kept": 6942,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "weight": {
+     "expected": 5493,
+     "kept": 5493,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "rung": {
+     "expected": 2990,
+     "kept": 2990,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    }
+   },
+   "intact": 167,
+   "silent": 1833,
+   "dropped": 0,
+   "previewDiffers": 1907
+  },
+  "BD": {
+   "tested": 2000,
+   "rejected": 94,
+   "expected": 52770,
+   "kept": 45145,
+   "lost": 5318,
+   "altered": 0,
+   "unreadable": 2307,
+   "added": 0,
+   "byAttribute": {
+    "model": {
+     "expected": 10923,
+     "kept": 10434,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 489
+    },
+    "reasoning": {
+     "expected": 10923,
+     "kept": 10434,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 489
+    },
+    "effort": {
+     "expected": 4202,
+     "kept": 4014,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 188
+    },
+    "mode": {
+     "expected": 2516,
+     "kept": 2392,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 124
+    },
+    "reasoningDescription": {
+     "expected": 5556,
+     "kept": 0,
+     "lost": 5318,
+     "altered": 0,
+     "unreadable": 238
+    },
+    "lora": {
+     "expected": 3225,
+     "kept": 3089,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 136
+    },
+    "paramSize": {
+     "expected": 6942,
+     "kept": 6628,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 314
+    },
+    "weight": {
+     "expected": 5493,
+     "kept": 5246,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 247
+    },
+    "rung": {
+     "expected": 2990,
+     "kept": 2908,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 82
+    }
+   },
+   "intact": 150,
+   "silent": 1756,
+   "dropped": 80,
+   "previewDiffers": 0
+  },
+  "CD": {
+   "tested": 2000,
+   "rejected": 0,
+   "expected": 52770,
+   "kept": 46045,
+   "lost": 6725,
+   "altered": 0,
+   "unreadable": 0,
+   "added": 0,
+   "byAttribute": {
+    "model": {
+     "expected": 10923,
+     "kept": 10923,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoning": {
+     "expected": 10923,
+     "kept": 10923,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "effort": {
+     "expected": 4202,
+     "kept": 4202,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "mode": {
+     "expected": 2516,
+     "kept": 2516,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoningDescription": {
+     "expected": 5556,
+     "kept": 0,
+     "lost": 5556,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "lora": {
+     "expected": 3225,
+     "kept": 3225,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "paramSize": {
+     "expected": 6942,
+     "kept": 6942,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "weight": {
+     "expected": 5493,
+     "kept": 5493,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "rung": {
+     "expected": 2990,
+     "kept": 1821,
+     "lost": 1169,
+     "altered": 0,
+     "unreadable": 0
+    }
+   },
+   "intact": 128,
+   "silent": 1872,
+   "dropped": 0,
+   "previewDiffers": 0
+  },
+  "BCD": {
+   "tested": 2000,
+   "rejected": 0,
+   "expected": 52770,
+   "kept": 47214,
+   "lost": 5556,
+   "altered": 0,
+   "unreadable": 0,
+   "added": 0,
+   "byAttribute": {
+    "model": {
+     "expected": 10923,
+     "kept": 10923,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoning": {
+     "expected": 10923,
+     "kept": 10923,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "effort": {
+     "expected": 4202,
+     "kept": 4202,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "mode": {
+     "expected": 2516,
+     "kept": 2516,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "reasoningDescription": {
+     "expected": 5556,
+     "kept": 0,
+     "lost": 5556,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "lora": {
+     "expected": 3225,
+     "kept": 3225,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "paramSize": {
+     "expected": 6942,
+     "kept": 6942,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "weight": {
+     "expected": 5493,
+     "kept": 5493,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    },
+    "rung": {
+     "expected": 2990,
+     "kept": 2990,
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 0
+    }
+   },
+   "intact": 167,
+   "silent": 1833,
+   "dropped": 0,
+   "previewDiffers": 0
+  }
+ }
+}

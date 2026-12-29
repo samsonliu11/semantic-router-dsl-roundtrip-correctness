@@ -1,0 +1,185 @@
+{
+ "mutants": [
+  {
+   "mutant": "unmutated",
+   "file": "parser.go",
+   "passed": 526,
+   "killedByGoTests": [],
+   "killedByGrid": {}
+  },
+  {
+   "mutant": "parser ignores reasoning_description",
+   "file": "parser.go",
+   "passed": 520,
+   "killedByGoTests": [
+    "TestModelRefReasoningDescriptionSurvivesDSLRoundTrip",
+    "TestModelRefReasoningDescriptionKeepsExactText",
+    "TestCandidateIterationReasoningDescriptionSurvivesDSLRoundTrip",
+    "TestReferenceConfigSurvivesDSLRoundTrip"
+   ],
+   "killedByGrid": {
+    "modelRefs/decompiled text": {
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    },
+    "modelRefs/merged configuration": {
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    },
+    "candidateIterations/merged configuration": {
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    },
+    "candidateIterations/merged iteration": {
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    }
+   }
+  },
+  {
+   "mutant": "AST JSON omits reasoningDescription",
+   "file": "ast_json.go",
+   "passed": 525,
+   "killedByGoTests": [
+    "TestModelRefReasoningDescriptionSurvivesDSLRoundTrip"
+   ],
+   "killedByGrid": {
+    "modelRefs/decompiled text": {
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    }
+   }
+  },
+  {
+   "mutant": "compiler drops it from modelRefs",
+   "file": "compiler_routes.go",
+   "passed": 520,
+   "killedByGoTests": [
+    "TestModelRefReasoningDescriptionSurvivesDSLRoundTrip",
+    "TestModelRefReasoningDescriptionKeepsExactText",
+    "TestCandidateIterationReasoningDescriptionSurvivesDSLRoundTrip",
+    "TestReferenceConfigSurvivesDSLRoundTrip"
+   ],
+   "killedByGrid": {
+    "modelRefs/merged configuration": {
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    },
+    "candidateIterations/merged configuration": {
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    }
+   }
+  },
+  {
+   "mutant": "compiler drops it from iterations",
+   "file": "compiler_routes.go",
+   "passed": 522,
+   "killedByGoTests": [
+    "TestCandidateIterationReasoningDescriptionSurvivesDSLRoundTrip",
+    "TestReferenceConfigSurvivesDSLRoundTrip"
+   ],
+   "killedByGrid": {
+    "candidateIterations/merged iteration": {
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    }
+   }
+  },
+  {
+   "mutant": "decompiler drops it from modelRefs",
+   "file": "decompiler_convert.go",
+   "passed": 521,
+   "killedByGoTests": [
+    "TestModelRefReasoningDescriptionSurvivesDSLRoundTrip",
+    "TestModelRefReasoningDescriptionKeepsExactText",
+    "TestCandidateIterationReasoningDescriptionSurvivesDSLRoundTrip",
+    "TestReferenceConfigSurvivesDSLRoundTrip"
+   ],
+   "killedByGrid": {
+    "modelRefs/decompiled text": {
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    },
+    "modelRefs/merged configuration": {
+     "lost": 2352,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    }
+   }
+  },
+  {
+   "mutant": "decompiler drops it from iterations",
+   "file": "decompiler_decisions.go",
+   "passed": 522,
+   "killedByGoTests": [
+    "TestCandidateIterationReasoningDescriptionSurvivesDSLRoundTrip",
+    "TestReferenceConfigSurvivesDSLRoundTrip"
+   ],
+   "killedByGrid": {
+    "candidateIterations/merged configuration": {
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    },
+    "candidateIterations/merged iteration": {
+     "lost": 784,
+     "altered": 0,
+     "unreadable": 0,
+     "added": 0
+    }
+   }
+  },
+  {
+   "mutant": "decompiler writes it unescaped",
+   "file": "decompiler_convert.go",
+   "passed": 525,
+   "killedByGoTests": [
+    "TestModelRefReasoningDescriptionKeepsExactText"
+   ],
+   "killedByGrid": {
+    "modelRefs/decompiled text": {
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 12064,
+     "added": 0
+    },
+    "modelRefs/merged configuration": {
+     "lost": 0,
+     "altered": 0,
+     "unreadable": 13408,
+     "added": 0
+    }
+   }
+  },
+  {
+   "mutant": "MODEL omitted although descriptions differ",
+   "file": "decompiler_decisions.go",
+   "passed": 524,
+   "killedByGoTests": [
+    "TestCandidateIterationReasoningDescriptionSurvivesDSLRoundTrip"
+   ],
+   "killedByGrid": {}
+  }
+ ]
+}

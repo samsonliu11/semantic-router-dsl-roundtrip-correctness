@@ -1,0 +1,35 @@
+{
+ "fix": "D",
+ "revisions": {
+  "before": "e2c862c35",
+  "after": "30a3b21f6"
+ },
+ "files": [
+  "dashboard/frontend/src/pages/editor/editorRoutePreview.test.ts"
+ ],
+ "before": {
+  "passed": 16,
+  "failed": [
+   "MODEL statements in the route preview and the saved route escapes quotes, backslashes and control characters in lora",
+   "MODEL statements in the route preview and the saved route escapes quotes, backslashes and control characters in mode",
+   "MODEL statements in the route preview and the saved route escapes quotes, backslashes and control characters in reasoningFamily",
+   "MODEL statements in the route preview and the saved route writes a weight of -1.25e-9 as a DSL number",
+   "MODEL statements in the route preview and the saved route writes a weight of 1e+21 as a DSL number",
+   "MODEL statements in the route preview and the saved route writes a weight of 1e-7 as a DSL number",
+   "MODEL statements in the route preview and the saved route writes a weight of 9223372036854776000 as a DSL number",
+   "MODEL statements in the route preview and the saved route writes each model of a route with its own attributes, in order",
+   "MODEL statements in the route preview and the saved route writes every attribute, in the saved order",
+   "MODEL statements in the route preview and the saved route writes lora",
+   "MODEL statements in the route preview and the saved route writes mode",
+   "MODEL statements in the route preview and the saved route writes reasoning turned off",
+   "MODEL statements in the route preview and the saved route writes reasoningFamily",
+   "MODEL statements in the route preview and the saved route writes the false and lora combination of the issue"
+  ],
+  "total": 30
+ },
+ "after": {
+  "passed": 30,
+  "failed": [],
+  "total": 30
+ }
+}

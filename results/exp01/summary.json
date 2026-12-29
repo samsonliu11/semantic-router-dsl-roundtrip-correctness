@@ -1,0 +1,236 @@
+{
+ "reproductions": [
+  {
+   "issue": 8978,
+   "revision": "73c381109",
+   "role": "before",
+   "observed": [
+    {
+     "model": "model-a",
+     "reasoning": false
+    }
+   ],
+   "expected": [
+    {
+     "model": "model-a",
+     "reasoning": false,
+     "reasoningDescription": "Prefer fast, direct answers."
+    }
+   ],
+   "holds": false
+  },
+  {
+   "issue": 8978,
+   "revision": "73c381109",
+   "role": "before",
+   "observed": [
+    {
+     "model": "model-a",
+     "reasoning": false
+    }
+   ],
+   "expected": [
+    {
+     "model": "model-a",
+     "reasoning": false
+    }
+   ],
+   "holds": true
+  },
+  {
+   "issue": 8978,
+   "revision": "ce89e0929",
+   "role": "after",
+   "observed": [
+    {
+     "model": "model-a",
+     "reasoning": false,
+     "reasoningDescription": "Prefer fast, direct answers."
+    }
+   ],
+   "expected": [
+    {
+     "model": "model-a",
+     "reasoning": false,
+     "reasoningDescription": "Prefer fast, direct answers."
+    }
+   ],
+   "holds": true
+  },
+  {
+   "issue": 8978,
+   "revision": "ce89e0929",
+   "role": "after",
+   "observed": [
+    {
+     "model": "model-a",
+     "reasoning": false
+    }
+   ],
+   "expected": [
+    {
+     "model": "model-a",
+     "reasoning": false
+    }
+   ],
+   "holds": true
+  },
+  {
+   "issue": 8978,
+   "revision": "main",
+   "role": "main",
+   "observed": [
+    {
+     "model": "model-a",
+     "reasoning": false,
+     "reasoningDescription": "Prefer fast, direct answers."
+    }
+   ],
+   "expected": [
+    {
+     "model": "model-a",
+     "reasoning": false,
+     "reasoningDescription": "Prefer fast, direct answers."
+    }
+   ],
+   "holds": true
+  },
+  {
+   "issue": 8978,
+   "revision": "main",
+   "role": "main",
+   "observed": [
+    {
+     "model": "model-a",
+     "reasoning": false
+    }
+   ],
+   "expected": [
+    {
+     "model": "model-a",
+     "reasoning": false
+    }
+   ],
+   "holds": true
+  },
+  {
+   "issue": 9013,
+   "revision": "73c381109+73c381109",
+   "role": "before #9011",
+   "observed": "  MODEL \"qwen3-8b\" (reasoning = false)",
+   "expected": "  MODEL \"qwen3-8b\" (reasoning = false, reasoning_description = \"Prefer fast, direct answers.\", rung = 1)",
+   "holds": false
+  },
+  {
+   "issue": 9013,
+   "revision": "main+30a3b21f6",
+   "role": "before",
+   "observed": "  MODEL \"qwen3-8b\" (reasoning = false)",
+   "expected": "  MODEL \"qwen3-8b\" (reasoning = false, reasoning_description = \"Prefer fast, direct answers.\", rung = 1)",
+   "holds": false
+  },
+  {
+   "issue": 9013,
+   "revision": "main+9f4cf1b89",
+   "role": "after",
+   "observed": "  MODEL \"qwen3-8b\" (reasoning = false, reasoning_description = \"Prefer fast, direct answers.\", rung = 1)",
+   "expected": "  MODEL \"qwen3-8b\" (reasoning = false, reasoning_description = \"Prefer fast, direct answers.\", rung = 1)",
+   "holds": true
+  },
+  {
+   "issue": 9174,
+   "revision": "c256272a8",
+   "role": "before, published",
+   "observed": {
+    "diagnostics": [
+     "error: 8:1: unexpected token \"}\""
+    ],
+    "priorities": null
+   },
+   "expected": {
+    "diagnostics": [],
+    "priorities": [
+     5,
+     2
+    ]
+   },
+   "holds": false
+  },
+  {
+   "issue": 9174,
+   "revision": "8177d6f3b",
+   "role": "after, published",
+   "observed": {
+    "diagnostics": [],
+    "priorities": [
+     5,
+     2
+    ]
+   },
+   "expected": {
+    "diagnostics": [],
+    "priorities": [
+     5,
+     2
+    ]
+   },
+   "holds": true
+  },
+  {
+   "issue": 9174,
+   "revision": "c256272a8",
+   "role": "before, opening brace",
+   "observed": {
+    "diagnostics": [],
+    "priorities": [
+     1,
+     2
+    ]
+   },
+   "expected": {
+    "diagnostics": [],
+    "priorities": [
+     5,
+     2
+    ]
+   },
+   "holds": false
+  },
+  {
+   "issue": 9174,
+   "revision": "8177d6f3b",
+   "role": "after, opening brace",
+   "observed": {
+    "diagnostics": [],
+    "priorities": [
+     5,
+     2
+    ]
+   },
+   "expected": {
+    "diagnostics": [],
+    "priorities": [
+     5,
+     2
+    ]
+   },
+   "holds": true
+  },
+  {
+   "issue": 10102,
+   "revision": "e2c862c35",
+   "role": "before",
+   "observed": "  MODEL \"example-model\"",
+   "expected": "  MODEL \"example-model\" (reasoning = false, lora = \"example-adapter\")",
+   "holds": false
+  },
+  {
+   "issue": 10102,
+   "revision": "30a3b21f6",
+   "role": "after",
+   "observed": "  MODEL \"example-model\" (reasoning = false, lora = \"example-adapter\")",
+   "expected": "  MODEL \"example-model\" (reasoning = false, lora = \"example-adapter\")",
+   "holds": true
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+diff --git a/dashboard/frontend/src/lib/dslMutations.ts b/dashboard/frontend/src/lib/dslMutations.ts
+index dcee3ee5a..2660e8d39 100644
+--- a/dashboard/frontend/src/lib/dslMutations.ts
++++ b/dashboard/frontend/src/lib/dslMutations.ts
+@@ -502,9 +502,11 @@ export interface RouteModelInput {
+   reasoning?: boolean
+   effort?: string
+   mode?: string
++  reasoningDescription?: string
+   lora?: string
+   paramSize?: string
+   weight?: number
++  rung?: number
+   reasoningFamily?: string
+ }
+ 
+@@ -533,9 +535,13 @@ export function serializeModelRef(m: RouteModelInput): string {
+   if (m.mode) attrs.push(`mode = ${quoteDSLString(m.mode)}`)
+   if (m.reasoning !== undefined) attrs.push(`reasoning = ${m.reasoning}`)
+   if (m.effort) attrs.push(`effort = ${quoteDSLString(m.effort)}`)
++  if (m.reasoningDescription) {
++    attrs.push(`reasoning_description = ${quoteDSLString(m.reasoningDescription)}`)
++  }
+   if (m.lora) attrs.push(`lora = ${quoteDSLString(m.lora)}`)
+   if (m.paramSize) attrs.push(`param_size = ${quoteDSLString(m.paramSize)}`)
+   if (m.weight !== undefined) attrs.push(`weight = ${formatDslNumber(m.weight)}`)
++  if (m.rung !== undefined) attrs.push(`rung = ${m.rung}`)
+   if (m.reasoningFamily) attrs.push(`reasoning_family = ${quoteDSLString(m.reasoningFamily)}`)
+   const attrStr = attrs.length > 0 ? ` (${attrs.join(', ')})` : ''
+   return `${quoteDSLString(m.model)}${attrStr}`
+diff --git a/dashboard/frontend/src/pages/editor/editorRoute.ts b/dashboard/frontend/src/pages/editor/editorRoute.ts
+index 16623baeb..9decb92b4 100644
+--- a/dashboard/frontend/src/pages/editor/editorRoute.ts
++++ b/dashboard/frontend/src/pages/editor/editorRoute.ts
+@@ -19,9 +19,11 @@ export function astModelToInput(model: ASTModelRef): RouteModelInput {
+     reasoning: model.reasoning,
+     effort: model.effort,
+     mode: model.mode,
++    reasoningDescription: model.reasoningDescription,
+     lora: model.lora,
+     paramSize: model.paramSize,
+     weight: model.weight,
++    rung: model.rung,
+     reasoningFamily: model.reasoningFamily,
+   }
+ }
+diff --git a/dashboard/frontend/src/types/dsl.ts b/dashboard/frontend/src/types/dsl.ts
+index efa78458e..c4d542d58 100644
+--- a/dashboard/frontend/src/types/dsl.ts
++++ b/dashboard/frontend/src/types/dsl.ts
+@@ -124,9 +124,11 @@ export interface ASTModelRef {
+   reasoning?: boolean
+   effort?: string
+   mode?: string
++  reasoningDescription?: string
+   lora?: string
+   paramSize?: string
+   weight?: number
++  rung?: number
+   reasoningFamily?: string
+   pos: ASTPosition
+ }

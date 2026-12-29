@@ -1,0 +1,55 @@
+{
+ "seed": 10001,
+ "writers": {
+  "references": 20000,
+  "goStageErrors": [],
+  "goKept": 20000,
+  "tsKept": 20000,
+  "equal": 20000,
+  "sameSpelling": 15986,
+  "differentSpelling": {
+   "go": "effort = \"\\\\\\\"\\u2028//=$1\\\\a}🚀\\\\\\\"'fast\", reasoning = false, reasoning_description = \"été reason\"",
+   "ts": "effort = \"\\\\\\\" //=$1\\\\a}🚀\\\\\\\"'fast\", reasoning = false, reasoning_description = \"été reason\""
+  },
+  "largeWeights": [
+   {
+    "weight": "9007199254740992",
+    "go": "kept",
+    "goWrote": "weight = 9007199254740992",
+    "ts": "kept"
+   },
+   {
+    "weight": "9223372036854775000",
+    "go": "kept",
+    "goWrote": "weight = 9223372036854775000",
+    "ts": "kept"
+   },
+   {
+    "weight": "9223372036854776000",
+    "go": "compile@1",
+    "goWrote": "weight = 9223372036854776000",
+    "ts": "kept"
+   },
+   {
+    "weight": "1e+21",
+    "go": "compile@1",
+    "goWrote": "weight = 1000000000000000000000",
+    "ts": "kept"
+   },
+   {
+    "weight": "1.5e+300",
+    "go": "compile@1",
+    "goWrote": "weight = 1500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "ts": "kept"
+   }
+  ]
+ },
+ "scanners": {
+  "inputs": 20000,
+  "rejectedByGoLexer": 12815,
+  "accepted": 7185,
+  "closed": 6523,
+  "agree": 7185,
+  "disagree": []
+ }
+}
